@@ -20,12 +20,16 @@ Share of attacks caught, against some twenty patterns like those of a small fire
 |---|---|---|
 | Same tools, 444 attack shapes never seen | 78.2% | **99.4%** |
 | 1,684 tests written by OWASP experts, 150 rules | 18.5% | **85.5%** |
+| A real site attacked in 2025, 300 attack addresses | 79.7% | **83.7%** |
 
-The first exam is easy: the attacks come from the same tools as the lessons. The second is the most honest: each rule is judged by a model that has seen none of its tests.
+The first exam is easy: the attacks come from the same tools as the lessons. In the second, each rule is judged by a model that has seen none of its tests.
+
+The third is the most honest: 213,205 visits to an Indonesian site, labelled by researchers, taken only once with no change to the model afterwards. Against a common attack tool, **the simple patterns do almost as well**. The gap widens on OWASP's more varied attacks.
 
 What about false alarms?
 
-- On 3,914 visits to a real site: 0. **This is too good to be true**: the same site was used to find and fix the model's mistakes. Expect a few false alarms elsewhere.
+- On the 2025 site: 198 ordinary visits accused, about one in a thousand. Nearly all come from pages with an unusual address, such as `id=2023|UG4913|2025|1|B`. Simple patterns: none. These alerts were reviewed by hand.
+- On 3,914 visits to another site: 0, but that site had been used to correct the model, so it proves nothing.
 - On 420 harmless texts written by OWASP to look like attacks: 52% are wrongly accused. He is too wary of jargon.
 
 ## The trap in the data
@@ -69,7 +73,8 @@ python -m gainde /var/log/nginx/access.log
 
 - **SR-BH 2020**: Sureda Riera et al., Harvard Dataverse, [doi:10.7910/DVN/OGOIXX](https://doi.org/10.7910/DVN/OGOIXX), CC0. Labels corrected by [SR-BH2020-fix](https://huggingface.co/datasets/mattebit/SR-BH2020-fix), CC0.
 - **Attack tests**: [OWASP Core Rule Set](https://github.com/coreruleset/coreruleset), Apache 2.0.
-- **A real site's log**: [elastic/examples](https://github.com/elastic/examples), Apache 2.0. Used for measuring, not copied here.
+- **Log of the site attacked in 2025**: [Web Server Log Dataset](https://zenodo.org/records/20001206), Zenodo, MIT. Used for the last exam, not copied here.
+- **An ordinary log, for tuning**: [elastic/examples](https://github.com/elastic/examples), Apache 2.0. Used for measuring, not copied here.
 - **Fonts**: Gabarito and Nunito Sans, OFL.
 - **Characters**: drawn by an AI in Subframe for this project.
 

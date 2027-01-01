@@ -24,12 +24,16 @@ Part des attaques repérées, face à une vingtaine de motifs comme ceux d'un pe
 |---|---|---|
 | Les mêmes outils, 444 formes d'attaque jamais vues | 78,2 % | **99,4 %** |
 | 1 684 essais écrits par les experts de l'OWASP, 150 règles | 18,5 % | **85,5 %** |
+| Un vrai site attaqué en 2025, 300 adresses d'attaque | 79,7 % | **83,7 %** |
 
-Le premier examen est facile : les attaques sortent des mêmes outils que les leçons. Le deuxième est le plus honnête : chaque règle est jugée par un modèle qui n'en a vu aucun essai.
+Le premier examen est facile : les attaques sortent des mêmes outils que les leçons. Au deuxième, chaque règle est jugée par un modèle qui n'en a vu aucun essai.
+
+Le troisième est le plus honnête : 213 205 visites d'un site indonésien, étiquetées par des chercheurs, passées une seule fois et sans retoucher le modèle ensuite. Face à un outil d'attaque courant, **les motifs simples font presque aussi bien**. L'écart se creuse sur les attaques plus variées de l'OWASP.
 
 Et les fausses alertes ?
 
-- Sur 3 914 visites d'un vrai site : 0. **Ce chiffre est trop beau** : ce même site a servi à trouver et à corriger les erreurs du modèle. Il faut s'attendre à quelques fausses alertes ailleurs.
+- Sur le site de 2025 : 198 visites ordinaires accusées, environ une sur mille. Presque toutes viennent de pages à l'adresse inhabituelle, comme `id=2023|UG4913|2025|1|B`. Les motifs simples : aucune. Ces alertes ont été relues à la main.
+- Sur 3 914 visites d'un autre site : 0, mais ce site avait servi à corriger le modèle. Ce n'est donc pas une preuve.
 - Sur 420 textes sans danger, écrits par l'OWASP pour ressembler à des attaques : 52 % sont accusés à tort. Il se méfie trop du jargon.
 
 Tout se refait, voir [donnees/LISEZMOI.md](donnees/LISEZMOI.md).
@@ -90,7 +94,8 @@ Les tests : `pytest`, puis `npm test` dans `frontend`.
 
 - **SR-BH 2020** : Sureda Riera et al., Harvard Dataverse, [doi:10.7910/DVN/OGOIXX](https://doi.org/10.7910/DVN/OGOIXX), CC0. Étiquettes corrigées par [SR-BH2020-fix](https://huggingface.co/datasets/mattebit/SR-BH2020-fix), CC0.
 - **Essais d'attaque** : [OWASP Core Rule Set](https://github.com/coreruleset/coreruleset), Apache 2.0.
-- **Journal d'un vrai site** : [elastic/examples](https://github.com/elastic/examples), Apache 2.0. Il sert aux mesures et n'est pas recopié ici.
+- **Journal du site attaqué en 2025** : [Web Server Log Dataset](https://zenodo.org/records/20001206), Zenodo, MIT. Il sert au dernier examen et n'est pas recopié ici.
+- **Journal ordinaire, pour les réglages** : [elastic/examples](https://github.com/elastic/examples), Apache 2.0. Il sert aux mesures et n'est pas recopié ici.
 - **Polices** : Gabarito et Nunito Sans, licence OFL.
 - **Personnages** : dessinés par une IA dans Subframe, pour ce projet.
 

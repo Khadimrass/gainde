@@ -2,7 +2,7 @@
 
 ## Le projet en trois phrases
 
-Gaïndé lit le journal d'un site web, reconnaît les attaques et les explique à quelqu'un qui n'est pas du métier. Le modèle pèse 229 Ko et tourne dans le navigateur : le journal, plein d'adresses IP de clients, ne quitte jamais l'ordinateur. Il repère 85,5 % d'attaques écrites par des experts qu'il n'a jamais vues, contre 18,5 % pour une vingtaine de motifs classiques.
+Gaïndé lit le journal d'un site web, reconnaît les attaques et les explique à quelqu'un qui n'est pas du métier. Le modèle pèse 229 Ko et tourne dans le navigateur : le journal, plein d'adresses IP de clients, ne quitte jamais l'ordinateur. Il repère 85,5 % d'attaques écrites par des experts qu'il n'a jamais vues, contre 18,5 % pour une vingtaine de motifs classiques. Sur un vrai site attaqué, l'écart est plus petit, et je le dis.
 
 ## La démonstration, en une minute
 
@@ -22,9 +22,9 @@ Gaïndé lit le journal d'un site web, reconnaît les attaques et les explique �
 | Le modèle ignore le navigateur | Dans les données, le navigateur trahit la réponse. Dans la vraie vie, non |
 | Python et TypeScript | Python pour apprendre et pour les serveurs, TypeScript pour le site. 346 cas communs empêchent les deux de diverger |
 
-## Huit questions probables
+## Dix questions probables
 
-**99 %, c'est trop beau, non ?** Oui, et je le dis sur le site. Ces attaques sortent des mêmes outils que l'entraînement. C'est pour ça qu'il y a l'examen de l'OWASP : 85,5 %, avec des règles entières jamais vues.
+**99 %, c'est trop beau, non ?** Oui, et je le dis sur le site. Ces attaques sortent des mêmes outils que l'entraînement. C'est pour ça qu'il y a deux autres examens, venus d'ailleurs.
 
 **C'est quoi, la fuite que tu as trouvée ?** Presque toutes les attaques du jeu de données ont été lancées en trois jours par des outils qui se présentaient comme Firefox 70. « Firefox 70, donc attaque » donne 93,8 % sans rien comprendre. J'ai retiré le navigateur et l'heure, et j'ai cherché des examens ailleurs.
 
@@ -34,7 +34,11 @@ Gaïndé lit le journal d'un site web, reconnaît les attaques et les explique �
 
 **Une erreur que tu as corrigée ?** La première version accusait 558 visites innocentes sur un vrai site : elle prenait les liens venus de Google pour des attaques. Je ne lis plus que ce qui suit le nom du site d'origine, avec des motifs simples. Plus tard, le modèle accusait des fichiers normaux de WordPress, parce que les outils avaient frappé ces dossiers. Je lui ai appris les mêmes adresses sans attaque.
 
-**Et les fausses alertes ?** Zéro sur 3 914 visites, mais ce site a servi à corriger mes erreurs : ce n'est plus un examen pur. Sur des textes pièges de l'OWASP, il se trompe une fois sur deux. C'est son point faible.
+**Et sur un vrai site ?** J'ai gardé un dernier examen, passé une seule fois : 213 205 visites d'un site indonésien attaqué en 2025. Gaïndé voit 83,7 % des adresses d'attaque, les motifs simples 79,7 %. Il accuse 198 visites ordinaires, environ une sur mille, à cause d'adresses avec des barres verticales. Les motifs, aucune.
+
+**Alors pourquoi ne pas garder les motifs ?** Je garderais les deux. Les motifs pour bloquer, parce qu'ils ne se trompent presque jamais. Le modèle pour prévenir, parce qu'il voit les formes que personne n'a encore écrites : 85,5 % contre 18,5 % sur les essais de l'OWASP.
+
+**Pourquoi ne pas avoir corrigé ces fausses alertes ?** Parce que je les ai vues dans l'examen final. Si je corrige, je n'ai plus le droit d'afficher cette note : il me faut un nouveau journal. C'est la prochaine étape.
 
 **Que rate-t-il ?** Tout ce qui n'est pas dans l'adresse : le contenu des formulaires, une attaque lente, un mot de passe volé. Et les ordres au serveur sont la famille la moins bien vue, 77 %.
 
