@@ -71,5 +71,13 @@
  "file": {
   "visites": 144,
   "justes": 137
+ },
+ "terrain": {
+  "visites": 213205,
+  "attaques": 300,
+  "modele": 0.837,
+  "motifs": 0.797,
+  "fausses": 198,
+  "fausses_motifs": 0
  }
 }

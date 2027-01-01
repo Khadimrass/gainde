@@ -8,6 +8,7 @@ Les gros fichiers ne sont pas dans ce dépôt. Pour tout refaire, les téléchar
 | `data_capec_multilabel_fix.csv` | [SR-BH2020-fix](https://huggingface.co/datasets/mattebit/SR-BH2020-fix) | CC0 | `211d386cebc715613b070c82b3aad2b47eabcf7a7babffddc2240765cc59b99c` |
 | Le dépôt `coreruleset` | [GitHub](https://github.com/coreruleset/coreruleset), version `b8531dd` | Apache 2.0 | |
 | `apache_logs` | [elastic/examples](https://github.com/elastic/examples), version `6d86454` | Apache 2.0 | |
+| `organization-x.zip` | [Web Server Log Dataset](https://zenodo.org/records/20001206) | MIT | |
 
 Puis, dans cet ordre :
 
@@ -16,7 +17,10 @@ pip install -e ".[dev]"
 python outils/preparer.py data_capec_multilabel_fix.csv CHEMIN/coreruleset CHEMIN/apache_logs
 python outils/entrainer.py CHEMIN/apache_logs
 python outils/exporter.py data_capec_multilabel_fix.csv data_capec_multilabel.csv
+python outils/examiner.py CHEMIN/organization-x
 ```
+
+Le dernier examen ne sert qu'une fois. Si on corrige le modèle après l'avoir regardé, il faut en trouver un autre.
 
 ## Ce qui a été nettoyé
 
