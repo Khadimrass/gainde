@@ -6,7 +6,7 @@ python outils/exporter.py SRBH_FIX.csv SRBH_ORIGINE.csv
 import json
 import re
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta, timezone
 from pathlib import Path
 
 import numpy as np
@@ -14,11 +14,12 @@ import pandas as pd
 
 RACINE = Path(__file__).parents[1]
 sys.path.insert(0, str(RACINE))
+from preparer import CAPEC, CORRECTIONS, famille, noyau  # noqa: E402
+
 from gainde.conduite import conduites  # noqa: E402
 from gainde.journal import lire  # noqa: E402
 from gainde.modele import Modele  # noqa: E402
 from gainde.visite import OUTILS, juger  # noqa: E402
-from preparer import CAPEC, CORRECTIONS, famille, noyau  # noqa: E402
 
 PUBLIC = RACINE / "frontend" / "public"
 PART = {"client": 84, "base": 14, "fichiers": 10, "commande": 9, "code": 7, "script": 5, "reponse": 5, "ailleurs": 7, "outil": 5}
@@ -76,11 +77,15 @@ def main() -> None:
         g = g.assign(forme=g.noyau.map(famille)).sample(frac=1, random_state=7)
         g = g.drop_duplicates("request_http_request") if f in ("client", "outil") else pd.concat([g.drop_duplicates("forme"), g[g.duplicated("forme")]])
         tirage += [(r, f) for _, r in g[:n].iterrows()]
-    ordre = h.permutation(len(tirage))
+    reste, ordre = [int(i) for i in h.permutation(len(tirage))], []
+    while reste:  # jamais deux attaques de la même famille à la suite, quand c'est possible : la file se regarde mieux
+        avant = tirage[ordre[-1]][1] if ordre else ""
+        k = next((k for k, i in enumerate(reste) if tirage[i][1] == "client" or tirage[i][1] != avant), 0)
+        ordre.append(reste.pop(k))
     file, juste = [], 0
     for i in ordre:
         r, f = tirage[i]
-        v = lire(ligne(r, "192.0.2.1", datetime(2020, 7, 18, tzinfo=timezone.utc)))
+        v = lire(ligne(r, "192.0.2.1", datetime(2020, 7, 18, tzinfo=UTC)))
         a = juger(v, modele).classe
         juste += (a == "client") == (f == "client")
         file.append({"m": v.methode, "u": v.url, "s": v.statut, "r": v.referent, "a": v.agent, "f": f})
