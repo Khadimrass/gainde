@@ -18,7 +18,7 @@ export function Methode() {
   }, []);
   const avis = modele && url.trim() ? jugerAdresse(url.trim(), modele) : null;
   useTon(avis && avis.classe !== "client" ? "danger" : "calme");
-  const { owasp, memes_outils: memes, vrai_site: site, origine, file } = resultats;
+  const { owasp, memes_outils: memes, terrain, origine, file } = resultats;
   return (
     <main className="page methode">
       <h1>{t("Comment il reconnaît un voleur", "How he spots a burglar")}</h1>
@@ -64,12 +64,12 @@ export function Methode() {
           <div>
             <h3>{t("Les attaques écrites par des experts", "Attacks written by experts")}</h3>
             <Duel modele={owasp.modele} motifs={owasp.motifs} />
-            <p>{t(`${nombre(owasp.attaques)} essais publiés par le projet OWASP Core Rule Set, pour ${nombre(owasp.regles)} règles. Chaque règle est jugée par un gardien qui n'en a vu aucun essai. C'est l'examen le plus honnête.`, `${nombre(owasp.attaques)} tests published by the OWASP Core Rule Set project, for ${nombre(owasp.regles)} rules. Each rule is judged by a guard who has seen none of its tests. This is the most honest exam.`)}</p>
+            <p>{t(`${nombre(owasp.attaques)} essais publiés par le projet OWASP Core Rule Set, pour ${nombre(owasp.regles)} règles. Chaque règle est jugée par un gardien qui n'en a vu aucun essai.`, `${nombre(owasp.attaques)} tests published by the OWASP Core Rule Set project, for ${nombre(owasp.regles)} rules. Each rule is judged by a guard who has seen none of its tests.`)}</p>
           </div>
           <div>
-            <h3>{t("La vie normale d'un vrai site", "A real site's normal life")}</h3>
-            <p className="gros">{t(`${nombre(site.alertes)} fausse alerte sur ${nombre(site.lignes)} visites`, `${nombre(site.alertes)} false alarms in ${nombre(site.lignes)} visits`)}</p>
-            <p>{t("Ce zéro est trop beau : ce site a aussi servi à trouver et corriger ses erreurs. Sur le tien, attends-toi à quelques fausses alertes.", "This zero is too good: the same site was also used to find and fix his mistakes. On yours, expect a few false alarms.")}</p>
+            <h3>{t("Un vrai site attaqué en 2025", "A real site attacked in 2025")}</h3>
+            <Duel modele={terrain.modele} motifs={terrain.motifs} />
+            <p>{t(`Le journal d'un organisme indonésien : ${nombre(terrain.visites)} visites, et ${nombre(terrain.attaques)} adresses d'attaque désignées par les règles de ses chercheurs. Passé une seule fois, sans retoucher le modèle ensuite : c'est l'examen le plus honnête. Ici, les motifs simples font presque aussi bien.`, `The log of an Indonesian organisation: ${nombre(terrain.visites)} visits, and ${nombre(terrain.attaques)} attack addresses singled out by its researchers' rules. Taken only once, with no change to the model afterwards: the most honest exam. Here, the simple patterns do almost as well.`)}</p>
           </div>
         </div>
       </section>
@@ -106,6 +106,7 @@ export function Methode() {
 
       <section className="texte">
         <h2>{t("Ce qu'il ne sait pas faire", "What he cannot do")}</h2>
+        <p>{t(`Il crie parfois pour rien. Sur le vrai site de 2025, il a accusé ${nombre(terrain.fausses)} visites ordinaires, environ une sur mille, presque toutes sur des pages à l'adresse inhabituelle, comme « id=2023|UG4913|2025 ». Les motifs simples n'en ont accusé aucune.`, `He sometimes shouts for nothing. On the real 2025 site he accused ${nombre(terrain.fausses)} ordinary visits, about one in a thousand, nearly all on pages with an unusual address, such as “id=2023|UG4913|2025”. The simple patterns accused none.`)}</p>
         <p>{t("Il lit l'adresse demandée, pas ce qui est écrit dans un formulaire : le journal d'un serveur ne le garde pas. Une attaque cachée là lui échappe.", "He reads the requested address, not what is typed into a form: a server log does not keep it. An attack hidden there gets past him.")}</p>
         <p>{t(`Il se méfie trop du jargon. Sur ${nombre(owasp.pieges.textes)} textes sans danger écrits par les experts pour ressembler à des attaques, il en accuse ${pourcent(owasp.pieges.modele, 0)}.`, `He is too wary of jargon. Out of ${nombre(owasp.pieges.textes)} harmless texts written by the experts to look like attacks, he accuses ${pourcent(owasp.pieges.modele, 0)}.`)}</p>
         <p>{t(`Dans la file de La porte, tirée au hasard, il a raison ${nombre(file.justes)} fois sur ${nombre(file.visites)}. Quand il se trompe, c'est écrit.`, `In the randomly drawn queue at The door, he is right ${nombre(file.justes)} times out of ${nombre(file.visites)}. When he is wrong, it says so.`)}</p>
@@ -122,7 +123,10 @@ export function Methode() {
             <a href="https://github.com/coreruleset/coreruleset">OWASP Core Rule Set</a>, {t("les attaques des experts (Apache 2.0).", "the experts' attacks (Apache 2.0).")}
           </li>
           <li>
-            <a href="https://github.com/elastic/examples">elastic/examples</a>, {t("le journal du vrai site (Apache 2.0).", "the real site's log (Apache 2.0).")}
+            <a href="https://github.com/elastic/examples">elastic/examples</a>, {t("un journal ordinaire, pour les réglages (Apache 2.0).", "an ordinary log, for tuning (Apache 2.0).")}
+          </li>
+          <li>
+            <a href="https://zenodo.org/records/20001206">Web Server Log Dataset</a>, {t("le journal du site attaqué (MIT).", "the log of the attacked site (MIT).")}
           </li>
           <li>{t("Les personnages ont été dessinés par une IA dans Subframe.", "The characters were drawn by an AI in Subframe.")}</li>
         </ul>
