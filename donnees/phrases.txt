@@ -1,0 +1,1753 @@
+"Add to Home Screen" installs it like an app).
+"Can be found in Turkey" does not mean "in your neighbourhood".
+"I leave from this city, that month, for so many days, with this budget.
+"I'm leaving from Istanbul in April for 7 days with 60,000 TRY in total", plus what you like (the sea, warm weather, cool weather, not too far).
+"Saf" means "tasty" in Wolof.
+"The most frequent" is a simple and very strong rule:
+"What if" shows the first shock.
+(200+ devises dont l'ariary), avec l'adresse de secours recommandée par le projet, puis le dernier tableau enregistré
+(celui du bureau de change), prioritaire sur le taux du marché.
+(entre le 15 et le 20 du mois).
+(pour le ticket), cibles tactiles d'au moins 44 px.
+(remplacement),  (quantités, phrases au marché),  (apprentissage avec numpy et scipy, hors ligne).
+(substitution),  (amounts, market phrases),  and  (both languages),  (training with numpy and scipy, offline).
+,   @BotFather sur Telegram, commande   Bot d'alertes
+,   sources, dates de construction, état du serveur
+,   une chaîne aléatoire, et l'adresse du site  Protège les tâches planifiées
+, ) and TanStack Query
+, ainsi que la projection au rythme moyen.
+, and a projection at the average pace.
+, evaluated on a time split and compared with a naive baseline.
+, évalué sur une coupure temporelle (entraînement sur le passé, test sur la
+10 dishes, from thieboudienne to pizza, and where each ingredient comes from depending on the country where they are eaten.
+10 plats, du thiéboudienne à la pizza, et l'origine de chaque ingrédient selon le pays où on les mange.
+100 compute hours a month, and the database goes to sleep after 5 minutes without a query.
+100 heures de calcul par mois, et la base se met en veille après 5 minutes sans requête.
+11 dishes from Senegal, Morocco, Tunisia, Ethiopia and Turkey, the cost of their vegetables, and the swap that lowers it.
+11 plats du Sénégal, du Maroc, de Tunisie, d'Éthiopie et de Turquie, le coût de leurs légumes, et l'échange qui le fait baisser.
+140 999 prix retenus, sur 5 937 jours, de 2006 à décembre 2026.
+140,999 prices kept, over 5,937 days, from 2006 to December 2026.
+150 ms par question à la base, parce que le serveur et la base étaient sur deux continents, et plus de cent questions à la suite.
+17 % des quantités.
+17% of the volume.
+18,6 % des vols sont arrivés en retard ;
+18.6% of flights arrived late;
+19,6 % d'erreur moyenne, contre 21,7 % si on dit que rien ne bouge et 20,6 % avec la saison seule.
+2024 est provisoire :
+22,9 % des vols du mois de test sont arrivés en retard.
+22.9% of the flights in the test month arrived late.
+26 fruits and vegetables, today's price, and how it compares with the usual one.
+26 fruits et légumes, leur prix du jour, et l'écart avec leur prix d'habitude.
+27 noms faux affichés au lieu de 44, mais 37 plats refusés à tort au lieu de 24
+29,6 de MRR, contre 30,7 pour Saf.
+38 dishes, from Morocco to South Africa:
+38 plats, du Maroc à l'Afrique du Sud :
+39 813 prévisions, d'une à huit semaines :
+39,813 forecasts, one to eight weeks ahead:
+4 000 crédits par jour pour un compte.
+4,000 credits a day per account.
+413 000 triangles par passage au départ, 174 000 à l'arrivée, sans différence visible.
+5,9 points en octobre 2026.
+6 % à 50 %.
+75 % des quantités.
+75% of the volume.
+76 % de justesse, 93 % dans les trois premiers, sur des photographes jamais vus.
+8 % des quantités.
+8% of the volume.
+80 % et plus :
+A 3D model that tells the truth:
+A Gemini agent with tool calls.
+A GitHub Actions job adds the daily bulletin, except on Sundays.
+A GitHub Actions job downloads the FAO files every month, reconciles them, runs the tests, then saves 20 small JSON files.
+A comparison of three destinations side by side.
+A dish is served, and the waitress brings it.
+A fake model replays turns written in advance (tool calls, then text), which checks the loop, tool errors and citations.
+A guest scans the code on their table and orders.
+A larger network (SigLIP) acted as its teacher during training.
+A layover in Addis Ababa does not.
+A layover in Paris or Amsterdam requires a transit visa.
+A loop can also come from radar vectoring or a training flight.
+A machine learning model estimates the risk that a flight arrives 15 minutes late or more, and explains why.
+A model trained on 49,044 real substitutions gives a nudge.
+A pantry that keeps itself:
+A pizza or a cat gets “this one, I don't know”.
+A product  A dish  On a phone
+A question in English is translated word by word before the search (), then Gemini answers in English.
+A random split would mix flights from the same day in training and
+A repeated send, on a bad network, makes a single order.
+A service worker (Workbox through ) caches the app, so it opens without a network.
+A speed check spots those whose code has been
+A transit rules engine, taken from PassportSafe.
+A tree model (LightGBM)  26%
+A trial restaurant in one click:
+A trip is created in three steps, with typical budgets for the destination.
+A watch keeps the language it was created in:
+A week in Madagascar:
+ANAC, Voo Regular Ativo (VRA) for Brazil:
+ANAC, Voo Regular Ativo (VRA) pour le Brésil :
+ATV lists  France-Visas, Auswärtiges Amt, NetherlandsWorldwide, Spanish government, European Commission, UK Home Office  Public sources
+Accueil  Fiche destination  Sur téléphone
+Acheter avec la prudence de Waañ  1 512  749
+Acheter juste la prévision  4 146  294
+Add (+ button)  Scan a receipt first:
+Afrique du Sud  Bobotie, Bunny chow
+Agent Gemini avec appels d'outils.
+Airport  Click an airport:
+Airports colored by their share of late flights (size:
+Airports use ICAO codes (SBGR):
+Ajouter (bouton +)  Scanner un ticket en premier :
+Ajouter la météo et le taux de change, comparer avec d'autres villes, et relever de vrais prix de marché pour mesurer la marge du marchand.
+Ajouter le document dans , avec son URL, sa date de lecture et ses phrases clés à surveiller, et son titre anglais dans .
+Ajouter un pays, c'est ajouter des lignes de données.
+All 192 countries have been covered since 22 December 2026.
+All the data is public and rebuilt automatically by the Données workflow (every day, or by hand).
+All times are in Brasília time:
+Aller en Cuisine avec le téléphone ouvert, puis Envoyer :
+Allergens are those of the usual product.
+Alors à quoi sert la prévision ?
+Also returns the risk at each hour of the day on the route.
+Altitudes go through a three-point median filter (OpenSky sometimes returns a single absurd altitude).
+Always answering "it will go up" would already get 58.7% of directions right, because of inflation.
+Always read the packaging.
+Among the 10% of flights rated riskiest, 49.8% did, more than
+An AUC around 0.71 is expected for this problem:
+An explanation for each prediction, from the SHAP contributions of the trees ( in LightGBM), grouped into
+An invented reference is removed and counted as a mistake.
+An order locks its restaurant while it takes the ingredients, all or nothing.
+Analyse d'un lien Google Flights
+Analyse visa des vols retour (requête SerpApi supplémentaire par offre).
+And Iran reports buying from the Emirates corn that Brazil says it sold to Iran.
+Angola  Muamba de galinha
+Application web installable sur le téléphone (PWA), pensée pour les voyages à petit budget dans des pays où le réseau
+Apprendre l'écart à la saison, pas le prix.
+Argon2 passwords, sessions stored as hashes, three roles, origin checks, a strict content policy, replaceable table codes, and tests proving that two restaurants can't see each other.
+At each reading, every flight found goes through the rules engine:
+Attente  Deux boucles ou plus
+Aucun e-mail n'est demandé :
+Aucune clé n'est nécessaire.
+Aucune donnée publique ne décrit le guedj ou le nététou.
+Aucune variable d'environnement n'est nécessaire.
+Aujourd'hui  Ce qu'il reste pour aujourd'hui en grand (recalculé chaque jour selon ce qui a déjà été dépensé), puis le ticket du jour :
+Aujourd'hui, un resto s'ouvre en moins de deux secondes, et un bon arrive en cuisine en un quart de seconde.
+Avant d'acheter, confirmer avec la compagnie (Timatic) ou l'ambassade.
+Avant d'atterrir, un avion doit parfois attendre son tour en décrivant des boucles, le circuit d'attente en « hippodrome ».
+Average the last 8 same days  27%
+Aéroport  Un clic sur un aéroport :
+Aéroports et pistes :
+Beaucoup de plats se cuisinent de dix façons dans le même pays.
+Before buying, confirm with the airline (Timatic) or the embassy.
+Before landing, an aircraft sometimes has to wait its turn by flying loops, known as a holding pattern.
+Belgique, Luxembourg (partielles) ;
+Below 150 examples, transparent rules take over, and the interface says which method was used.
+Benin  Amiwo with chicken
+Bilan  Graphique jour par jour face au budget quotidien (jours à venir en pointillé), répartition par catégorie, espèces contre carte, export CSV pour Excel.
+Boucle  Le cap, calculé à partir des positions, tourne de 330° ou plus dans le même sens en 15 min au plus, sous 7 000 m, à moins de 120 km de l'aéroport d'arrivée
+Budget  Flight, visa, cost on the ground and margin, converted to the currency of your choice (ECB rates, CFA franc at fixed parity), with the amount to save each month.
+Budget  Vol + visa + coût sur place + marge, converti dans la devise de son choix (taux BCE, franc CFA à parité fixe), avec le montant à épargner par mois.
+Bureau of Transportation Statistics, Reporting Carrier On-Time Performance :
+Bureau of Transportation Statistics, Reporting Carrier On-Time Performance:
+Burkina Faso  Tô with okra sauce, Riz gras
+Burkina Faso  Tô à la sauce gombo, Riz gras
+Buy exactly the forecast  4,146  294
+Buy with Waañ's caution  1,512  749
+Buying every evening for the next day, over the same days, with the demo recipes and prices:
+Bénin  Amiwo au poulet
+C'est le cas pour la liste espagnole.
+C'est le premier choc :
+C'est lui qui relie thiof et beyaz lahos, vérifié automatiquement sur GBIF.
+C'est mieux, et c'est encore peu :
+CC BY 4.0 licence.
+CI () checks the API (ruff, pytest) and the site (oxlint, TypeScript, Vitest, build) on every push.
+Cameroon  Ndolé, Poulet DG, Koki
+Cameroun  Ndolé, Poulet DG, Koki
+Cancelled flights are kept for the statistics but left out
+Captures du site en ligne le 23 décembre 2026, après la première nuit de collecte.
+Captures réalisées avec des dépenses d'exemple.
+Carte  Un pays au choix, États-Unis ou Brésil.
+Carte en SVG avec d3-geo (projection Albers USA) et les frontières de us-atlas, simplifiées à 27 Ko.
+Ce qu'on peut faire
+Ce que ces chiffres disent, et ce qu'ils ne disent pas :
+Ce que fait l'appli
+Ce que fait l'assistant
+Ce que fait le projet
+Ce que fait le site
+Ce que je dois savoir expliquer
+Ce que le suivi mesure.
+Ce que vaut la prévision
+Ce que vaut le modèle
+Ce sont des prix de gros, à İzmir :
+Celle de 2025 est un bulletin imprimé, avec deux produits par ligne et un encodage turc.
+Celle-ci ne coûte rien de mesurable.
+Central African Republic  Kanda
+Certains plats restent difficiles :
+Certains produits n'ont pas de vrai équivalent ici (l'injera, la sauce de noix de palme) :
+Ces chiffres sont ceux du 28 décembre 2026.
+Ces résultats sont ceux de la première publication.
+Changer de pays :
+Chaque critère donne une note de 0 à 1.
+Chaque dépense garde le taux du jour de sa saisie :
+Chaque escale produit des vérifications avec un statut gradué ;
+Chaque fil de calcul rechargeait mon programme entier au lieu de la bibliothèque seule, et ils s'attendaient tous.
+Chaque ingrédient est décrit par ce qu'il apporte (sel, goût fermenté, mer, liant, couleur...).
+Chaque objet, fait de dizaines de petites formes, est fondu en une seule avant d'être dessiné.
+Chaque offre passe par le moteur de règles, puis l'assistant propose la moins chère dont aucune escale n'exige de visa de transit.
+Chaque pays a son bol :
+Chaque plat tisse sa nappe :
+Chaque requête filtre par le restaurant de la session, jamais par un numéro reçu du navigateur.
+Chaque restaurant est étanche.
+Chaque réponse cite ses sources officielles.
+Chaque semaine, un workflow relit les pages officielles.
+Chaque soir  Ventes ratées  Portions jetées
+Chaque soir, il prévoit les ventes et calcule quoi acheter.
+Chaque texte est écrit en français et en anglais côte à côte (), et le choix est
+Chaque texte est écrit en français et en anglais côte à côte, là où il sert (), sur le site comme sur le serveur.
+Chaque vue a son adresse, à partager.
+Chaque échange est déclaré par le vendeur et par l'acheteur.
+Chaque échange y est déclaré deux fois, par le vendeur et par l'acheteur, et les deux versions ne sont d'accord à 10 % près que pour 60 % des quantités.
+Check a link  Paste a Google Flights link:
+Checking a Google Flights link
+Choisis la même région des deux côtés (ici Francfort) :
+Cinq destinations classées, chacune avec son drapeau, son rang et le détail des quatre critères.
+Cocoa beans and grains of rice hop along the routes, each with a little face, and each one stands for the same number of tonnes.
+Cocoa from Côte d'Ivoire goes first to the Netherlands
+Collection runs in GitHub Actions, in 5-hour slices restarted every hour.
+Commander comme un client.
+Commandes du bot :
+Comme les autres années  20,6 %  68,7 %
+Comment afficher 53 pays sans noyer les gens ?
+Comment as-tu choisi le réseau ?
+Comment as-tu évalué le modèle ?
+Comment décides-tu qui dit vrai ?
+Comment empêches-tu un restaurant de voir l'autre ?
+Comment le moteur décide
+Comment passer de un à 53 pays sans tout réécrire ?
+Comment sais-tu que le modèle regarde le plat et pas la nappe ?
+Comment sais-tu que le résultat est juste ?
+Comment évites-tu de voir l'avenir par erreur ?
+Compagnies aériennes  OpenFlights  ODbL
+Comparison sites rank flights by price and duration, without looking at the passport.
+Compléter les listes nationales de VTA (Italie, Portugal, Suisse…) et ajouter un test par source.
+Congo  Poulet à la moambe
+Congo Cookbook, Afrik.com, Explore Parts Unknown, Southern Foodways Alliance and others (all the links are on the Method page).
+Congo Cookbook, Afrik.com, Explore Parts Unknown, Southern Foodways Alliance et d'autres (tous les liens sont dans la page Méthode).
+Continuer sans réseau au fond du supermarché, après une première visite.
+Cook a dish from home with what you can buy where you live.
+Coordonnées des aéroports :
+Copy last week  5,359  498
+Copy the same day of last week  34%
+Cost of living  World Bank:
+Coupon icons created by Magnific – Flaticon.
+Coupon icônes créées par Magnific – Flaticon.
+Coverage depends on OpenSky's volunteer receivers:
+Coût de la vie  Banque mondiale :
+Crops and livestock products.
+Création d'un voyage en trois étapes, avec des budgets types pour la destination.
+Cuisiner un plat du pays avec les courses d'ici.
+Côte d’Ivoire  Attiéké poisson, Alloco, Kedjenou de poulet
+D'où vient ce qu'on mange ?
+DR Congo  Pondu, Fish liboke
+Dans « Et si », les pays et les grains tristes sont ceux qui manqueraient.
+Dela Gothic One and Figtree.
+Dela Gothic One et Figtree.
+Department of Transportation data) and Brazil (data from ANAC,
+Des accolades ont suffi.
+Des centaines de grains, mais un seul appel de dessin par forme.
+Des entiers partout  Grammes et centimes :
+Des fèves de cacao et des grains de riz y sautillent, avec un visage :
+Des indices comparés au panier entier.
+Des lots et un journal  On sort le plus vieux d'abord, et on sait toujours pourquoi le stock a bougé
+Des phrases d'explication rédigées par Gemini, puis vérifiées :
+Des questions dont la bonne réponse est connue mesurent trois choses :
+Des règles d'abord, le modèle ensuite.
+Des tests vérifient qu'il ne reste pas de français dans une réponse anglaise et que les deux langues donnent le même classement.
+Deux exemples de ce que cela corrige.
+Deux ingrédients qui partagent les mêmes composés ne se remplacent presque jamais.
+Deux pays, un modèle chacun :
+Deux quotas gratuits guident les choix :
+Deux règles simples à battre d'abord.
+Deux semaines voisines se ressemblent.
+Differences from the United States ():
+Différence entre exactitude et confiance.
+Différences avec les États-Unis () :
+Diverted flights are removed (no comparable arrival time).
+Dix désaccords moyens sont ajoutés à chacun, pour ne pas juger un pays sur deux échanges.
+Dix téléphones sur les trois derniers poissons, c'est un test.
+Do not rely on it for an allergy.
+Documentation de l'API :
+Does the forecast work?
+Domestic flights in the United States and Brazil only:
+Données publiques, publiées avec un mois et demi environ de décalage
+DuckDB le lit au fil de l'eau, en SQL, sans serveur ni cluster.
+Duffel reste branché en option, mais son mode test () ne renvoie que des offres fictives :
+Découpage dans le temps, jamais au hasard.
+Dépenses  Toutes les dépenses rangées par jour, avec le total de chaque jour et un filtre par catégorie.
+Dépenses partagées entre plusieurs voyageurs (qui doit combien à qui).
+Déployer gratuitement (Render, site statique)
+EU Visa Code, France-Visas, NetherlandsWorldwide, Auswärtiges Amt, Spanish Ministry of Foreign Affairs, Madagascar e-visa fees, Ethiopian Airlines.
+Each country has its own bowl:
+Each criterion scores from 0 to 1.
+Each expense keeps the rate of the day it was entered, so the report does not move when rates change.
+Each ingredient is described by what it brings (salt, fermented taste, sea, thickening, colour...).
+Each layover produces checks with a graded status;
+Each offer goes through the rules engine, then the assistant suggests the cheapest one whose layovers require no transit visa.
+Each photo keeps the licence chosen by its author (see ,  and ).
+Each text is written in French and in English side by side (), and the choice is kept on the phone.
+Each text is written in French and in English side by side, in the code that uses it (), on the site as on the server.
+Elle convient quand les écarts se comptent en « fois plus », pas en tonnes.
+Elle supprimait 3 millions de tonnes de riz du Cambodge vers le Viêt Nam, qui sont réelles.
+Elles comptaient des ingrédients ;
+Elles se contredisent :
+Elles se ressemblent (moins du double) :
+En 2016, le Mozambique déclare 49 millions de tonnes de sucre vendues à la France, presque tout le commerce mondial.
+En Turquie, le prix d'un légume peut tripler entre l'été et l'hiver, et l'inflation empêche de savoir si un prix est bon.
+En cas de conflit, je crois celui dont l'écart habituel est le plus petit.
+En faisant défiler les années, on voit vraiment les volumes grandir.
+En français et en anglais ().
+En français et en anglais, sur ordinateur, tablette et téléphone.
+En français et en anglais.
+En ligne, en français et en anglais :
+En ligne, les en-têtes COOP et COEP autorisent le calcul sur plusieurs cœurs.
+En moyenne, l'écart est petit.
+En n'arrondissant que les poids, je les ai retrouvés.
+En rejouant le passé :
+Enter an itinerary  Manual entry with local times:
+Entry requirements by passport (199 × 199)  Passport Index dataset  MIT
+Errors are 8.7% smaller than with the first rule (3.8 to 12.0% when resampling whole quarters) and 4.2% smaller than with the second (2.6 to 5.5%).
+Escale aide à préparer un voyage.
+Escale answers the travel questions of a "difficult" passport:
+Escale helps you prepare a trip.
+Escale répond aux questions de voyage d'un passeport « difficile » :
+Escale à Paris  Sources et évaluation  Sur téléphone
+Essayer le site :
+Est-ce que la prévision marche ?
+Et comme les photographes du test sont tous nouveaux, un modèle qui aurait appris les nappes échouerait.
+Et comparer « Et si » à un vrai arrêt, comme celui du riz indien en 2023.
+Et l'Iran déclare acheter aux Émirats du maïs que le Brésil dit lui avoir vendu.
+Et le serveur ralentit quand on le presse :
+Et si on achetait chaque soir pour le lendemain, sur les mêmes jours, avec les recettes et les prix de démonstration :
+Et si un pays gardait tout  Mon assiette  Téléphone
+Et si ça devait servir à mille restaurants ?
+Et sur un appareil lent, c'est l'horloge du restaurant qui ralentit, pas la file de clients qui s'allonge :
+Et un plat vendu cinq fois par jour varie beaucoup par pur hasard :
+Et une erreur que tu as faite ?
+Ethiopia  Doro wat, Misir wat, Atakilt wat
+Europe ou en Turquie, seules des moyennes sont publiées.
+Event page  Statistics  On a phone
+Every 30 seconds, the position of each aircraft in a 2.2° × 3° box around Istanbul, through the OpenSky Network API (ADS-B).
+Every 3D object is built in code (), with no 3D file or outside image.
+Every answer cites its official sources.
+Every dish weaves its own cloth:
+Every evening  Missed sales  Portions wasted
+Every feature is computed from the flight schedule, published weeks before departure:
+Every trade is reported twice, by the seller and by the buyer, and the two versions agree to within 10% for only 60% of the volume.
+Every view has its own address to share.
+Every week, a workflow rereads the official pages.
+Everything comes from FAOSTAT (FAO, CC BY 4.0 licence):
+Exchange rates  European Central Bank, through Frankfurter  on the fly
+Exchange rates  Frankfurter (European Central Bank)  Free
+Exigences d'entrée par passeport (199 × 199)  Passport Index dataset  MIT
+Expenses  Every expense by day, with each day's total and a filter by category.
+Explanations written by Gemini, then checked:
+Explication de chaque prédiction par les contributions SHAP des arbres ( de LightGBM), regroupées en
+Explore the bowl in 3D:
+Explorer le bol en 3D :
+Extra orbit  A single loop
+FAO has neither reviewed nor endorsed this project.
+FEFO (premier périmé, premier sorti) et le lien avec un ERP comme SAP :
+Faire goûter et noter les remplacements par des gens qui cuisinent, pour avoir de vraies données sur ces plats.
+Faire ses courses :
+FastAPI, SQLAlchemy and Postgres on the server, React, TypeScript and three.js on the site, WebSocket between them.
+Features, worked out from the past only:
+Fiche d'un événement  Statistiques  Sur téléphone
+Fish and informal trade are missing.
+Five ranked destinations, each with its flag, its rank and the detail of the four criteria.
+FlavorGraph, Apache 2.0 :
+Flight distance counts for 30%.
+Flight path, altitude and weather of an extra orbit  Holds by hour, minutes lost, longest holds  Mobile version
+Flights  Google Flights, through SerpApi  on request
+Flights are well ranked:
+Follow, What if, My plate, Method
+Following prices, and "buy or wait"
+For an African traveller, an Istanbul → Antananarivo flight through Athens at 39,000 TRY can look like the best choice, although a layover in the Schengen area may require an airport transit visa (ATV), even without leaving the airport.
+For each year, the model only saw earlier prices.
+For layovers and transit visas, use Escale.
+France and the Netherlands, for example, require it for Senegalese passports.
+France, Allemagne, Pays-Bas, Espagne (officielles ;
+France, Germany, Netherlands, Spain (official;
+Français et anglais :
+GET    A random actual flight
+GET    Actual flights of the test month (filters:
+GET    Airports (coordinates, flights, share of late flights) and busiest routes of the test month
+GET    Aéroports (coordonnées, vols, taux de retard) et routes les plus fréquentées du mois de test
+GET    Mois utilisés, compagnies, aéroports, résultats
+GET    Months used, airlines, airports, results
+GET    Risk, factors and what happened, for an actual flight
+GET    Risque, facteurs et ce qui s'est passé pour un vol réel
+GET    Statistics of the test month and detailed metrics
+GET    Statistiques du mois de test et métriques détaillées
+GET    Un aéroport :
+GET    Un vol réel au hasard
+GET    Vols réels du mois de test (filtres :
+GISMo, réseau de neurones de l'article d'origine  31,5
+GISMo, the neural network of the original paper  31.5
+GitHub pauses scheduled jobs in a public repository after 60 days without activity:
+GitHub suspend les tâches planifiées d'un dépôt public sans activité depuis 60 jours :
+Go-around  Within 20 km of the airport, a descent below 800 m above the runway, then a climb of at least 400 m before landing.
+Google Flights links do not contain times:
+Guinea  Sweet potato leaf sauce
+Guinea-Bissau  Caldo de mancarra
+Guinée  Sauce feuilles de patate
+Guinée-Bissau  Caldo de mancarra
+Hachage d'un mot de passe (Argon2) et empreinte d'un jeton de session :
+Haral automatically spots these holds, extra orbits and go-arounds at Istanbul Airport (IST) and Sabiha Gökçen (SAW), from real aircraft positions, then sets them against weather and traffic.
+Haral est un outil d'observation, pas une source opérationnelle.
+Haral is an observation tool, not an operational source.
+Haral repère automatiquement ces attentes, les tours supplémentaires et les remises des gaz à l'aéroport d'Istanbul (IST) et à Sabiha Gökçen (SAW), à partir des positions réelles des avions, puis les croise avec la météo et le trafic.
+Hard-to-find products are marked "not everywhere".
+Hold  Two loops or more
+Hors ligne avec un service worker, parce qu'on s'en sert au fond d'un supermarché.
+How good it is
+How good the forecast is
+How good the model is
+How it is built
+How the engine decides
+I chose its settings on 2019 to 2022, then measured once on 2023 to 2026.
+If a key sentence disappears, the document is marked "To reread".
+If not, the same part in the dish?
+If they have none, Saf suggests something else straight away.
+If you live in Turkey, most of the ingredients of a thieboudienne are at the market, but under another name, and a few are not sold at all.
+Il a juste du premier coup trois fois sur quatre, et le bon plat est dans ses trois premières idées 93 fois sur 100.
+Il additionne le vol, le visa, les jours sur place et une marge, et le convertit dans la monnaie de l'utilisateur au taux BCE du jour.
+Il appelle des outils, lit leurs résultats et cite les références qu'ils renvoient.
+Il calcule aussi ce que coûtent les légumes d'un plat, et quel échange fait baisser l'addition.
+Il combine des règles lisibles (le rôle de chaque ingrédient) et un modèle appris sur 49 044 remplacements réels.
+Il devient utile à partir de trois.
+Il départage donc des candidats déjà valables.
+Il est repris de PassportSafe et couvre :
+Il fait pire que cette règle pour l'ail, l'aneth, le gombo, la menthe, l'oignon, la pomme de terre et le persil.
+Il faut retrouver le vrai remplaçant parmi 6 653 ingrédients.
+Il faut toujours lire l'emballage.
+Il ne prévoit ni les prix, ni la réaction des autres vendeurs.
+Il ne remplace ni l'ambassade ni la compagnie aérienne.
+Il ne sait rien des ingrédients.
+Il perdait contre la règle de saison, surtout en 2022, quand l'inflation a explosé.
+Il peut aider un candidat, jamais l'écarter, parce qu'il connaît mal les ingrédients africains.
+Il reste plus grand certains mois :
+Il sait dire non.
+Il suit ensuite le
+Ils n'appellent ni Gemini ni SerpApi.
+In 2016, Mozambique reports selling 49 million tonnes of sugar to France, almost all of world trade.
+In English and French ().
+In French and English, on computer, tablet and phone.
+In French and English.
+Interface en pastels clairs (rose, lilas, menthe) avec des pétales de sakura, polices Nunito et Courier Prime
+Istanbul → Antananarivo via Paris pour un passeport sénégalais).
+It adds up the flight, the visa, the days on the ground and a margin, and converts the total to the user's currency at the ECB rate of the day.
+It becomes useful from week three.
+It calls tools, reads their results and cites the references they return.
+It can help a candidate, never rule one out, because it knows little about African ingredients.
+It can say no.
+It covers the EU common list, the national lists (France, Netherlands, Germany, Spain, Belgium…), the exemptions (Schengen visa, residence permits…) and the German airports without a transit area.
+It does worse than that rule for garlic, dill, okra, mint, onions, potatoes and parsley.
+It knows nothing about ingredients.
+It predicts neither prices nor how other sellers would react.
+It replaces neither the embassy nor the airline.
+It stays larger in some months:
+It then follows the price every day, counting only the flights possible with that passport, predicts whether to buy now or wait, sends Telegram alerts and works out the total trip budget.
+Its head scores each area of the photo and the answer is the average of those scores, so “where I looked” shows the exact computation.
+Ivory Coast  Attiéké with fish, Alloco, Chicken kedjenou
+J'achète jusqu'au point où un kilo de plus risque de coûter plus qu'il ne rapporte :
+J'ai ajouté une condition :
+J'ai aussi perdu neuf points avec la quantification classique, qui arrondit les valeurs intermédiaires.
+J'ai choisi les réglages sur 2019 à 2022, puis mesuré une seule fois sur 2023 à 2026, soit 39 813 prévisions.
+J'ai choisi ses réglages sur 2019 à 2022, puis mesuré une seule fois sur 2023 à 2026.
+J'ai comparé onze réseaux publics avec la même petite tête, en validation croisée, sans toucher au test.
+J'ai construit le jeu de données (4 784 photos libres téléchargées, 2 794 gardées après tri), entraîné le réseau et mis le tout dans un site où le modèle tourne sur l'appareil du visiteur.
+J'ai donc interdit ce cas, et un test le vérifie.
+J'ai donné aux fils leur propre fichier, puis ajouté un essai dans un vrai navigateur, avec les mêmes en-têtes, à chaque envoi.
+J'ai déjà essayé un gros réseau comme professeur du petit :
+J'ai ensuite réduit les facettes des petites pièces :
+J'ai gardé la règle et n'ai appris que le reste.
+J'ai gardé la règle pour le connu et réservé l'apprentissage au reste.
+J'ai regardé les résultats du test entre deux versions :
+Je compare les ventes à la récolte :
+Je dois pouvoir défendre chaque ligne, surtout pour les plats des autres pays :
+Je les ai précisés, et des tests gardent les bons choix.
+Je leur demandais de réapprendre une règle que je connaissais déjà.
+Je mesure, pour chaque pays, l'écart habituel entre ses déclarations et celles de ses partenaires.
+Je ne peux pas le prouver échange par échange.
+Je passerais par Redis ou par les notifications de Postgres.
+Je préfère un calcul simple et honnête.
+Je retire aussi de l'apprentissage les prévisions dont l'arrivée tombe dans l'année de test.
+Je vis en Turquie et je cuisine africain :
+Je vérifie que les totaux mondiaux sont plausibles, que les petits échanges laissés de côté pèsent moins de 3 %, et j'affiche sur la page Méthode la part des quantités en conflit.
+Jusqu'à 30 % du budget total sur place :
+K-moyennes, et pourquoi dans OKLab plutôt qu'en RVB :
+Keep going without a network at the back of the supermarket, after a first visit.
+Kenya  Ugali and sukuma wiki, Githeri
+Kenya  Ugali et sukuma wiki, Githeri
+Known dishes wrongly turned down  51 of 393
+L'API répond en anglais avec .
+L'appli demande toujours de vérifier
+L'erreur est la part des assiettes prévues en trop ou en moins.
+L'escale à Addis-Abeba n'en exige pas.
+L'escale à Paris ou à Amsterdam exige un visa de transit.
+L'humeur dit quelque chose.
+L'idée de juger chaque pays sur ses désaccords vient de la base BACI du CEPII, en bien plus simple ici.
+L'idée en trois phrases
+L'idée est séduisante, les données la contredisent.
+L'idée vient d'un passeport sénégalais :
+L'image Docker écoute sur  :
+L'évaluation automatique pose ses questions en français :
+LSTM compilé en WebAssembly) lit la photo dans le navigateur ;
+La 3D animée, ce n'est pas lourd ?
+La CI () vérifie l'API (ruff, pytest) et le site (oxlint, TypeScript, Vitest, construction) à chaque push.
+La FAO n'a ni relu ni approuvé ce projet.
+La France n'a rien déclaré.
+La France ou les Pays-Bas, par exemple, l'exigent pour les passeports sénégalais.
+La carte du Brésil
+La carte le montre photo par photo.
+La collecte tourne dans GitHub Actions, par tranches de 5 heures relancées chaque heure.
+La comparaison de trois destinations côte à côte.
+La compression () stocke chaque poids sur 8 bits, avec une échelle par canal.
+La construction de la météo est donc incrémentale :
+La couverture dépend des récepteurs bénévoles d'OpenSky :
+La cuisine reçoit le bon, la réserve se vide selon la recette, et Waañ dit quoi racheter pour demain.
+La distance du vol compte pour 30 %.
+La démonstration, en une minute
+La fiche destination :
+La fourchette annoncée à 80 % contient le vrai prix 79,8 % du temps.
+La fourchette à 80 % tient 79,8 % du temps.
+La halle ne publie ni l'origine, ni la qualité, ni le bio.
+La langue suit celle du
+La lecture d'un ticket dépend de la photo :
+La moyenne des 8 derniers mêmes jours  27 %
+La méthode de Waañ, trente lignes de numpy  26 %
+La page Méthode affiche les plus récents, remesurés chaque lundi.
+La page Méthode du site donne le score de chacun.
+La page de ces produits le dit.
+La page « Sources officielles » affiche ces scores.
+La photo est réduite et passée en niveaux de gris avant la lecture.
+La photo ne quitte pas le téléphone.
+La phrase de recherche  Visa, sécurité, météo des douze mois et budget  Version mobile
+La phrase du titre se change d'un clic, et la page prend la couleur de l'aliment.
+La plus dure à battre est la fréquence :
+La prédiction d'un vol futur remplace le trafic et la journée de l'avion par leurs valeurs habituelles pour cette route,
+La prévision (, ).
+La prévision ne connaît ni la météo, ni les jours fériés.
+La quantification habituelle coûtait neuf points de justesse sur le premier essai.
+La rangée montre donc une région, et un menu cherchable range tout le reste.
+La relecture a quand même trouvé des absurdités (du beurre rance remplacé par de la sauce soja) :
+La rose des distances :
+La réserve  Les prévisions
+La version retenue la garde pour les remplacements connus et n'apprend que le reste.
+Lanla reconnaît 38 plats africains sur une photo, raconte leur histoire et montre où il a regardé.
+Lanla te dit son nom, d'où il vient, et te montre où il a regardé.
+Lanla tells you its name, where it comes from, and shows you where it looked.
+Lanla, c'est quoi ce plat ?
+Lanla, what is this dish?
+Le  construit le site React, puis le sert avec l'API dans une seule image (Render, offre gratuite).
+Le bon plat dans les trois premières idées  93 %
+Le bon plat du premier coup, sur 393 photos  76 %
+Le bon sens 72,1 % du temps quand le prix bouge vraiment.
+Le bouton « Chercher les vols » interroge Google Flights et ajoute le prix du vol au budget.
+Le cacao de Côte d'Ivoire part d'abord aux Pays-Bas
+Le chiffre de GISMo vient de l'article, je ne l'ai pas recalculé.
+Le chiffre est trente fois au-dessus de l'habitude de ce couple, et dépasse un tiers du commerce mondial :
+Le circuit qui suit ne compte pas comme une boucle
+Le classement les pondère :
+Le client commande sur son téléphone, et le bon tombe en cuisine au même moment
+Le client scanne le code de sa table et commande.
+Le collecteur garde donc tout en mémoire et n'écrit que toutes les 20 minutes.
+Le coût sur place est une estimation à partir d'un seul repère et du niveau des prix national ;
+Le dernier mois sert de test, l'avant-dernier de validation, le reste
+Le direct dit « ça a changé », pas « voici les données »  Un message perdu ne laisse pas un écran faux :
+Le direct est en mémoire, donc un seul serveur.
+Le direct passe par la mémoire du serveur :
+Le décor, ajouté ensuite, monte à 229 000.
+Le fichier fait plusieurs gigaoctets une fois ouvert.
+Le flux envoie des événements au fil de l'eau :
+Le franc CFA et le franc comorien utilisent leur parité fixe avec l'euro.
+Le gain est de 8,7 % sur la première règle (de 3,8 à 12,0 % en tirant les trimestres au hasard) et de 4,2 % sur la seconde (de 2,6 à 5,5 %).
+Le modèle  Résultats sur le mois de test, justesse des probabilités, variables les plus utiles, causes des retards, limites.
+Le modèle () part d'un réseau public (TinyViT-21M).
+Le modèle cite  et le serveur renumérote en , … dans l'ordre d'apparition.
+Le modèle classe les vols par risque ;
+Le modèle connaît les versions que les gens prennent en photo, pas toutes les recettes de famille.
+Le modèle dans le navigateur  Vie privée, pas de serveur à payer, pas d'attente au réveil
+Le modèle de prédiction a besoin de données :
+Le modèle est comparé à une règle simple :
+Le modèle ne répond pas de mémoire.
+Le modèle part d'une règle simple, « le prix bougera comme les autres années à cette époque », et n'apprend que ce qu'elle rate :
+Le modèle part de la règle la plus forte et corrige ce qu'elle rate.
+Le modèle reste faible, donc il ne décide jamais seul.
+Le moteur cherche le produit vendu ici qui en couvre le plus, ou un duo :
+Le moteur et les modèles
+Le moteur ne connaît pas les pays :
+Le même code marche pour une banane courbée et pour un cube.
+Le même produit, sous un autre nom ?
+Le niveau des retards change beaucoup d'un mois à l'autre au Brésil.
+Le nom scientifique comme clé.
+Le nom scientifique ne change pas d'un pays à l'autre.
+Le panier et les prix suivis restent sur l'appareil, sans compte.
+Le partage () met toutes les photos d'un même photographe dans le même tas.
+Le pays qui vend n'est pas toujours celui qui récolte :
+Le poisson et le commerce informel manquent.
+Le poisson, absent de cette base.
+Le premier extrait fait 20,6 millions de lignes.
+Le premier qui prend le verrou l'a.
+Le premier scan télécharge environ 8 Mo (moteur + modèles) :
+Le prix ne bougera pas  21,7 %
+Le prix payé, pas seulement les tonnes.
+Le profil (passeport, pays de résidence, visas et titres de séjour détenus) est pris en compte partout :
+Le projet en trois phrases
+Le projet est né d'un cas réel :
+Le quota gratuit d'Open-Meteo ne permet pas de télécharger trois ans de relevés pour 192 pays en une fois.
+Le quota gratuit est protégé :
+Le réseau de neurones tourne dans le navigateur, sans serveur.
+Le serveur dit ce qui a changé, l'écran le relit.
+Le serveur lit deux fichiers et répond en quelques millisecondes.
+Le serveur ne lit qu'un petit fichier JSON :
+Le service du soir :
+Le site () :
+Le site le signale quand la récolte est connue.
+Le site ne charge d'avance que les plats de la région affichée, et la 3D ne garde en mémoire que les six derniers bols.
+Le site ne s'endort jamais et ne coûte rien.
+Le site plantait au premier clic, dans les Chrome récents seulement.
+Le site s'ouvre hors ligne après une première visite.
+Le site s'ouvre sur 2023.
+Le stock vit dans des lots, et un journal garde chaque entrée et chaque sortie.
+Le test est aussi plus dur que d'habitude, parce qu'aucun photographe du test n'est dans l'apprentissage.
+Le thiof et le beyaz lahos sont tous les deux Epinephelus aeneus :
+Le thiéboudienne en 3D, ses étiquettes en turc et la liste de ce qui change
+Le titre et les chiffres s'affichent avant le globe.
+Le tri () a retiré 1 990 images :
+Le verrou est déjà par restaurant :
+Le visage est ensuite fondu dans la forme :
+Le vol le moins cher affiché par Google
+Le vol le moins cher n'est pas toujours le bon pour ton passeport.
+Le workflow `collect.yml` appelle  chaque matin.
+Le workflow Évaluation lance le banc de questions avec le secret  du dépôt, puis publie .
+Lecture des tickets sur le téléphone.
+Les 192 pays sont couverts depuis le 22 décembre 2026.
+Les 33 aliments en 3D et leurs visages sont sculptés en code à partir d'une boule ou d'un cube ;
+Les 53 pays africains de l'ONU, sauf Madagascar, et 83 plats :
+Les METAR de LTFM et LTFJ (aviationweather.gov) :
+Les alertes Telegram partent quand le prix passe sous le prix cible, baisse d'au moins 5 % depuis la dernière alerte,
+Les allergènes sont ceux du produit courant.
+Les altitudes passent par un filtre médian sur trois points (OpenSky renvoie parfois une altitude isolée aberrante).
+Les archives changent de libellés et de format.
+Les autres pays Schengen tombent en « À vérifier » pour les nationalités soumises à visa.
+Les autres reçoivent un refus clair, et leur panier reste.
+Les aéroports colorés selon leur taux de retard (taille :
+Les aéroports sont en code OACI (SBGR) :
+Les captures montrent de vraies réponses du site en ligne (Gemini 3.5 Flash-Lite, prix Google Flights du 11 décembre 2026).
+Les captures viennent du site lancé en local avec les données du 22 décembre 2026 ;
+Les causes affichées sont celles déclarées par les compagnies à BTS.
+Les chiffres à jour sont dans l'onglet « Le modèle » du site ;
+Les choix, et pourquoi
+Les clés  et  se mettent dans les variables d'environnement du service, jamais dans le code.
+Les comparateurs (Google Flights, Skyscanner…) classent les vols par prix et durée, sans tenir compte du passeport.
+Les couleurs de la nappe sont trouvées par k-moyennes dans l'espace OKLab.
+Les données changent une fois par an :
+Les données restent sur le téléphone :
+Les données viennent surtout de recettes nord-américaines.
+Les données vivent dans le navigateur du téléphone (IndexedDB, via Dexie) :
+Les dépenses enregistrées, elles, ne changent pas.
+Les espèces sont vérifiées sur GBIF.
+Les ingrédients africains y sont rares ou absents.
+Les liens Google Flights ne contiennent pas les horaires :
+Les motifs sont les miens, dessinés par le code :
+Les mots à connaître
+Les métriques sont exposées sur .
+Les nombres se lisent selon la langue ( ou ), et l'export CSV utilise le séparateur
+Les nouveaux bols tiennent chacun sur une ligne de  ;
+Les passages officiels restent en français.
+Les pays qui en manqueraient deviennent tristes.
+Les photos () viennent de Wikimedia Commons, avec leur auteur et leur licence.
+Les photos gardent chacune la licence de leur auteur (voir ,  et ).
+Les photos triées et leurs crédits sont dans la version photos, les réseaux essayés dans essais.
+Les plats, les recettes, les prix et le stock sont inventés pour la démonstration.
+Les plats, prix et recettes sont inventés, et le site le dit.
+Les prix viennent de Google Flights via SerpApi.
+Les prix viennent du portail de données ouvertes de la mairie d'İzmir, sous licence CC BY 4.0 :
+Les probabilités sont donc réglées sur les six
+Les produits difficiles sont marqués « pas partout ».
+Les quantités des plats africains viennent des recettes de Saf ;
+Les recettes, les quantités, les noms wolof et les rôles de chaque ingrédient ( et ).
+Les règles changent :
+Les règles de détection
+Les règles de notation
+Les règles de transit ne sont écrites qu'une fois :
+Les règles de visa changent :
+Les règles ne sont écrites qu'une fois :
+Les règles sont écrites en clair dans  et testées sur de vraies trajectoires.
+Les règles sont écrites en clair dans  et testées.
+Les régimes de visa changent :
+Les résultats Google Flights détaillent l'aller ;
+Les rôles, les recettes et les quantités sont écrits à la main :
+Les sites statiques ne se mettent pas en veille.
+Les tests de l'API utilisent des extraits réels des fichiers de visas et de pays, et des valeurs inventées pour la sécurité, les prix et la météo ( le précise).
+Les tests de l'agent n'appellent pas Gemini.
+Les tests rejouent trois arrivées réelles relevées la nuit du 11 au 12 décembre 2026 :
+Les tests reprennent des cas réels :
+Les tests vérifient que les deux langues donnent les mêmes décisions.
+Les tests vérifient que les deux langues donnent les mêmes verdicts.
+Les textes sont découpés en passages et la recherche se fait en BM25, avec synonymes et mise en avant du pays cité.
+Les tissus sont dessinés par le code et ne copient aucun motif existant.
+Les trajets relient les centres des pays, pas les vraies routes maritimes.
+Les ventes viennent d'un vrai restaurant de Stuttgart, d'octobre 2013 à novembre 2015 :
+Les vols sont bien rangés :
+Les échanges entre légumes et les quantités des plats turcs () sont des choix de cuisine :
+Les étagères, avec ce qu'il reste et ce qui manque  Des piles d'assiettes :
+Lesotho  Papa le moroho
+Licence CC BY 4.0.
+LightGBM avec les compagnies et aéroports en variables catégorielles natives (plus de 360 aéroports), arrêt de
+LightGBM model  0.681  0.335  0.143
+LightGBM model  0.709  0.403  0.161
+LightGBM with airlines and airports as native categorical features (more than 360 airports), early stopping on the
+Ligne pour le CV
+Lissage exponentiel, tas de réglage et tas de test, et pourquoi on ne choisit jamais sur le test.
+Listes de VTA  France-Visas, Auswärtiges Amt, NetherlandsWorldwide, gouvernement espagnol, Commission européenne, UK Home Office  Sources publiques
+Listes nationales de VTA couvertes :
+Live updates go through the server's memory, so there can be only one server.
+Live, in English and French:
+Loop  The heading, computed from positions, turns by 330° or more in the same direction within 15 min, below 7,000 m, within 120 km of the arrival airport
+METARs for LTFM and LTFJ (aviationweather.gov):
+Ma première règle écartait tous les pics isolés.
+Malawi  Chambo and nsima
+Malawi  Chambo et nsima
+Many dishes are cooked ten different ways in the same country.
+Map  Pick a country, United States or Brazil.
+Maroc  Tajine de poulet, Couscous aux sept légumes, Harira, Thé à la menthe
+Marsé  19,6 %  72,1 %
+Marsé groups the varieties of a product (median), then computes weekly prices.
+Marsé regroupe les variétés d'un même produit (médiane), puis calcule des prix hebdomadaires.
+Marsé suit chaque jour les prix de la halle d'İzmir, dit ce qui est bon marché par rapport à d'habitude, et prévoit les huit semaines suivantes avec une fourchette.
+Marsé suit chaque jour les prix de la halle d'İzmir, prévoit les huit semaines suivantes et calcule ce que coûtent les légumes d'un plat.
+Marsé tracks daily prices from the İzmir wholesale market in Turkey, forecasts the next eight weeks, and works out what the vegetables in a dish cost.
+Marsé, suivi et prévision des prix des fruits et légumes en Turquie (Python, scikit-learn, FastAPI, React, TypeScript) :
+Maurice  Vindaye de poisson
+Measured in a real browser, on photos taken by people whose pictures the model has never seen:
+Measured on 10,747 substitutions never used for training.
+Mes deux premières versions perdaient contre la fréquence (27,0 et 28,6).
+Mesuré dans un vrai navigateur, sur des photos prises par des gens dont le modèle n'a vu aucune image :
+Mesuré sur 10 747 remplacements jamais utilisés pour l'apprentissage.
+Method  Average error  Right direction when the price moves by more than 10%
+Method  Error for tomorrow
+Method  MRR  In the top 10
+Migrations de base de données avec Alembic.
+Mis à jour chaque mois par une chaîne automatique sur GitHub Actions.
+Modèle LightGBM  0,681  0,335  0,143
+Modèle LightGBM  0,709  0,403  0,161
+Modèle entraîné hors ligne.
+Mon premier modèle apprenait tout le mouvement d'un coup.
+Montrer le téléphone au vendeur :
+Morocco  Chicken tagine, Seven-vegetable couscous, Harira, Mint tea
+Most frequent substitute  29.6  51.2%
+Moteur de règles de transit.
+Mots de passe hachés avec Argon2, sessions gardées en empreinte, trois rôles, origine vérifiée, politique de contenu stricte, codes de table remplaçables.
+Mozambique  Matapa, Frango piri-piri
+Méthode  Erreur moyenne  Bon sens quand le prix bouge de plus de 10 %
+Méthode  Erreur pour demain
+Méthode  MRR  Dans les 10 premiers
+Météo  Open-Meteo, relevés quotidiens 2022 à 2024 à l'aéroport principal
+Même méthode, sur les données de l'ANAC.
+Mêmes composés aromatiques  0,9  1,8 %
+Mêmes recettes  3,9  9,0 %
+National ATV lists covered:
+Natural Earth, from world-atlas.
+Natural Earth, par world-atlas.
+Ne pas s'y fier pour une allergie.
+New  Blueprint, puis ce dépôt.
+New → Static Site, puis choisis ce dépôt.
+Nigeria  Jollof rice, Egusi soup, Suya
+Nigeria  Jollof rice, Soupe d’égousi, Suya
+No commercial use of the model trained on it.
+No email is asked for, so a lost password can't be recovered.
+No key is needed.
+No tail number and no cause of delay:
+Note tes dépenses de voyage sur place, même sans réseau, et sache chaque jour combien il te reste à dépenser.
+Note your travel expenses as you go, even without a network, and know every day how much you have left to spend.
+Numbers are read according to the language ( or ), and the CSV export uses the separator Excel expects in each language.
+On garde les vols intérieurs réguliers de passagers.
+On ne sait pas d'où vient ce qu'on mange.
+On pairs never seen before, it succeeds 10.1% of the time, against 1.2% for the simple rule.
+On peut aussi demander qui manquerait de cacao si la Côte d'Ivoire gardait le sien, ou d'où viennent les ingrédients d'un thiéboudienne à Dakar.
+On peut saisir son propre taux
+On this test month the probabilities are slightly too low, by 1 to 6 points depending on the group:
+On y trouve :
+Once a flight has landed, its path is analysed:
+One or two weeks ahead, Marsé does no better than "the price will not move".
+One request on this area costs 1 credit;
+Online, in English and in French:
+Only flights landing at IST or SAW are kept.
+Only information known in advance.
+Onze points de départ ont été comparés par validation croisée.
+Open-Meteo's free quota does not allow three years of readings for 192 countries in one go.
+Other Schengen countries come out as "To check" for nationalities that need a visa.
+Otherwise ten views of the same plate would end up in both training and test, and the score would be wrong.
+Otherwise, a sentence built without AI replaces it.
+Ou avec Docker :
+Oui, et l'intervalle va de 3,8 à 12 %.
+Outil  Ce qu'il fait
+Ouvrir un restaurant prenait plus de vingt secondes, alors que c'était instantané chez moi.
+Ouvrir un resto d'essai.
+Over six test months (May to October 2026), the average gap
+POST    Vol futur :
+PPP conversion factor (PA.NUS.PPP) divided by the official exchange rate (PA.NUS.FCRF)
+Page « Le modèle » :
+Parmi les 10 % de vols jugés les plus risqués, 49,8 % l'ont été,
+Partir d'un réseau déjà entraîné  Avec 14 à 180 photos par plat, un réseau parti de zéro n'apprendrait rien
+Pas d'adresse e-mail  La donnée la mieux protégée est celle qu'on ne demande pas
+Pas d'immatriculation ni de cause de retard :
+Pas d'usage commercial du modèle appris dessus.
+Pas de base de données :
+Pas de double vente ().
+Pas de serveur du tout.
+Pas la météo du jour ni le retard du vol précédent :
+PassportSafe analyse un itinéraire aérien selon la nationalité du voyageur :
+PassportSafe checks a flight itinerary against the traveller's nationality:
+Paths connect country centers, not actual shipping routes.
+Peu de photos (certains plats en ont quinze), et des plats qui se ressemblent vraiment :
+Photos d'autre chose refusées  109 sur 133
+Photos of something else turned down  109 of 133
+Plats connus refusés à tort  51 sur 393
+Plus de photos pour les plats faibles, avec l'aide des utilisateurs qui l'acceptent.
+Plus il y a de bons, plus les cuisiniers s'activent.
+Plus la cagette est remplie, moins le produit est cher par rapport à ses douze derniers mois.
+Plusieurs plats n'ont que trois à six photos de test :
+Poids sur 8 bits, calculs sur 32  Fichier quatre fois plus petit, sans perte mesurable
+Pour chaque aliment, un rayon trouve la surface à l'endroit de l'œil, de la joue ou de la bouche.
+Pour chaque année, le modèle n'a vu que les prix d'avant.
+Pour la 3D, placer chaque objet à la main ne tenait plus :
+Pour les escales et les visas de transit, utilise Escale.
+Pour plusieurs, il faudrait passer par Postgres ou Redis.
+Pour un voyageur africain, un vol Istanbul → Antananarivo via Athènes à 39 000 TRY peut sembler le meilleur choix… alors
+Pourquoi 26 % d'erreur, c'est bien ?
+Pourquoi 76 % et pas 95 % ?
+Pourquoi les Pays-Bas vendent-ils du cacao ?
+Pourquoi un intervalle par trimestres ?
+Pourquoi une moyenne de notes par zone donne une carte exacte :
+Prediction  The risk that a flight arrives 15 minutes late or more, the reasons that push it up or down, and the risk at each hour of the day on the same route:
+Prediction for a flight, on desktop and phone
+Prendre toujours l'un des deux garderait toutes ses erreurs.
+Prends un plat africain en photo :
+Prices come from Google Flights through SerpApi.
+Prices come from the İzmir city open data portal, licensed under CC BY 4.0:
+Probabilities are therefore calibrated on the last six
+Prédiction  Le risque qu'un vol arrive avec 15 minutes de retard ou plus, les raisons qui le font monter ou baisser, et le risque à chaque heure de la journée sur la même route :
+Prédiction d'un vol, sur ordinateur et sur téléphone
+Préréglages de budget pour plus de destinations.
+Prévision des ventes validée sur 252 jours réels (26 % d'erreur contre 34 %) et calcul des achats.
+Prêt, puis Salle et Servir :
+Public data, released about a month and a half later (between the 15th and the 20th).
+Puis ajouter un deuxième pays d'accueil :
+Puis, dans GitHub :
+Qu'est-ce qui est vrai dans les données ?
+Qu'est-ce qui n'a pas marché ?
+Quand on vit en Turquie, la plupart des ingrédients d'un thiéboudienne existent au marché, mais sous un autre nom, et quelques-uns ne s'y vendent pas.
+Quand un vol s'est posé, sa trajectoire est analysée :
+Quand une liste nationale n'est pas complète dans la base, l'appli n'affirme pas que le transit est sûr :
+Quantities for the African dishes come from the recipes in Saf;
+Que ferais-tu ensuite ?
+Que se passe-t-il si dix clients veulent le dernier poisson ?
+Quel a été le plus gros problème ?
+Quel biais as-tu trouvé ?
+Quel problème de données as-tu rencontré ?
+Questions whose right answer is known measure right answers, sourced answers and justified refusals.
+Qui perdrait le plus de ses achats, et combien les autres vendeurs devraient-ils exporter en plus ?
+Quoi acheter au marché cette semaine, et quoi laisser.
+Quoi acheter, et combien :
+RAG on official documents.
+RAG sur des documents officiels.
+RD Congo  Pondu, Liboke de poisson
+Rater une vente coûte la marge, jeter coûte l'ingrédient.
+React 19 and TypeScript, built with Vite, served by the FastAPI API (a single Docker image).
+React 19 et TypeScript, construit avec Vite, servi par l'API FastAPI (une seule image Docker).
+React 19, TypeScript, Vite, TanStack Query, three.js.
+React Router (one shareable address per screen:
+React Router (une adresse par écran, partageable :
+React, TypeScript, ONNX Runtime Web dans un Web Worker.
+React, TypeScript, ONNX Runtime Web in a Web Worker.
+React, TypeScript, Vite and three.js, with no server.
+React, TypeScript, Vite et three.js, sans serveur.
+Reading a receipt depends on the photo:
+Receipts are read on the phone.
+Recopier la semaine d'avant  5 359  498
+Recopier la semaine d'avant fait 34 %.
+Recopier le même jour, la semaine d'avant  34 %
+Remise des gaz  À moins de 20 km de l'aéroport, descente sous 800 m au-dessus de la piste, puis remontée d'au moins 400 m avant l'atterrissage.
+Remplaçant le plus fréquent  29,6  51,2 %
+Render demande , l'adresse d'une base Postgres (Neon a une offre gratuite).
+Renvoie aussi le risque à chaque heure de la journée sur la route.
+Report  Day-by-day chart against the daily budget (days to come are dotted), split by category, cash against card, CSV export for Excel.
+Repères de budget quotidien pour plus de pays.
+Restaurant Sales Data with Features, Fabian Taigel, CC BY 4.0.
+Right dish among the first three guesses  93%
+Right dish on the first guess, over 393 photos  76%
+Roles, recipes and amounts are written by hand:
+Rotterdam et Amsterdam sont des ports de passage.
+Routes animated with Motion, and a plane that flies along the
+Routes animées avec Motion, avion qui
+Rules are written only once:
+Réconcilier plutôt que choisir un camp.
+Réentraînement automatique chaque semaine.
+Réglée sur neuf mois de ventes, notée sur les 252 jours suivants, jamais vus.
+Répondre « ça va monter » à chaque fois donnerait déjà 58,7 % de bon sens, à cause de l'inflation.
+Réseau de départ :
+S'il n'en a pas, Saf propose aussitôt autre chose.
+SVG map with d3-geo (Albers USA projection) and the us-atlas borders, simplified to 27 KB.
+Sa largeur est réglée sur l'année précédente (prédiction conforme).
+Sa tête note chaque zone de la photo, et la réponse est la moyenne de ces notes :
+Saf  30,7  54,3 %
+Saf also points out the allergens that a substitute adds (miso contains soy and often gluten, nététou does not).
+Saf dit ce qu'on perd.
+Saf dit quoi demander au marché en turc, et par quoi remplacer ce qui manque en expliquant ce qu'on garde et ce qu'on perd.
+Saf dit quoi demander au vendeur, en turc, et par quoi remplacer ce qui manque, en expliquant ce qu'on garde et ce qu'on perd.
+Saf en donne une version simple, pas la version officielle, et un pays ne se résume pas à un ou deux plats.
+Saf gives a simple version, not the official one, and a country is more than one or two dishes.
+Saf says what you lose.
+Saf signale aussi les allergènes qu'un remplaçant ajoute (le miso contient du soja et souvent du gluten, le nététou n'en a pas).
+Saf tells you what to ask the seller for, in Turkish, and what to use when something is missing, explaining what you keep and what you lose.
+Saf, assistant de cuisine africaine en Turquie (53 pays, 83 plats) (Python, FastAPI, React, TypeScript, three.js) :
+Safety  US Department of State, travel advisories
+Saisir un itinéraire  Saisie manuelle avec heures locales :
+Same aroma compounds  0.9  1.8%
+Same as past years  20.6%  68.7%
+Same method, on ANAC data.
+Same recipes  3.9  9.0%
+Sans clé, l'appli tourne en mode démo (offres Istanbul → Antananarivo relevées sur Google Flights).
+Sans elle, le site marche, mais oublie tout à chaque redémarrage.
+Sans elles, un chiffre d'erreur ne veut rien dire.
+Sans source, l'assistant le dit au lieu d'inventer.
+Saved expenses do not change.
+Scientific names do not change from one country to the next.
+Screenshot of the French version.
+Screenshots of the French version, with sample expenses.
+Screenshots of the live site on 23 December 2026, after the first night of data collection.
+Search flights  Real Google Flights results (through SerpApi), sorted by price, with a verdict stamp on each offer and a filter to hide flights that need a transit visa.
+Senegal  Thieboudienne, Chicken yassa, Mafé, Soupou kandja, Thiakry, Bissap juice, Thiebou yapp, Domoda, Kaldou, Ngalakh
+Settings → Secrets and variables → Actions, ajoute  et  (mêmes valeurs).
+Seul, le chiffre ne dit rien.
+Seulement 8,7 % de mieux ?
+Seulement des informations connues à l'avance.
+Seuls les vols qui se posent à IST ou SAW sont gardés.
+Several dishes have only three to six test photos:
+Show your phone to the seller:
+Si c'est une règle de transit, la reporter dans , et traduire son texte dans  (un test le vérifie).
+Si le modèle pouvait écarter un candidat, il écarterait ce qu'il ne connaît pas.
+Si une phrase clé disparaît, le document passe « à relire ».
+Sierra Leone  Cassava leaf plasas
+Sierra Leone  Plasas aux feuilles de manioc
+SigLIP montait à 78 %, mais il pèse quatre fois plus :
+Sinon, dix vues de la même assiette se retrouveraient à la fois dans l'apprentissage et dans le test, et le score serait faux.
+Sinon, le même rôle dans le plat ?
+Sinon, saisie rapide :
+Sinon, une année de forte inflation ressemble à du jamais vu.
+Sinon, une phrase construite sans IA la remplace.
+Some dishes remain hard:
+Some products have no real equivalent here (injera, palm nut sauce):
+Soudan du Sud  Combo
+South Africa  Bobotie, Bunny chow
+Spanish consulates disagree on some countries, including Senegal, shown as "probably required");
+Species are checked on GBIF.
+Split by time, never at random.
+Standard quantisation cost nine points of accuracy on the first try.
+Suivi des prix et prédiction « acheter ou attendre »
+Suivre, Et si, Mon assiette, Méthode
+Sur 10 747 paires mises de côté, avec le MRR et le taux dans les 10 premiers, face à trois méthodes simples.
+Sur 252 jours simulés, 1 512 ventes ratées au lieu de 5 359, avec un peu plus de pertes.
+Sur 280 photos que les deux versions n'avaient jamais vues :
+Sur Render, la reconnaissance restait bloquée à 100 %, alors que tout marchait chez moi.
+Sur ce mois de test, les probabilités sont un peu trop basses, de 1 à 6 points selon le groupe :
+Sur le téléphone, ouvre le site puis « Ajouter à l'écran d'accueil » pour l'installer comme une appli.
+Sur les paires jamais vues, il passe de 1,2 % à 10,1 % dans les 10 premiers, et c'est le cas qui m'intéresse.
+Sur les paires jamais vues, il trouve dans 10,1 % des cas, contre 1,2 % pour la règle simple.
+Sur six mois de test (mai à octobre 2026), l'écart moyen entre
+Synchronisation chiffrée facultative entre deux appareils.
+São Tomé and Príncipe  Fish calulu
+São Tomé-et-Príncipe  Calulu de poisson
+Sécurité  Département d'État des États-Unis, conseils aux voyageurs
+Sénégal  Thiéboudienne, Yassa au poulet, Mafé, Soupou kandja, Thiakry, Jus de bissap, Thiébou yapp, Domoda, Kaldou, Ngalakh
+Séparer par photographe  Plusieurs photos de la même assiette dans les deux tas gonfleraient le score
+THY321 (deux boucles, attente), THY5UJ (un tour), THY5EK (remise des gaz).
+THY321 (two loops, a hold), THY5UJ (one orbit), THY5EK (a go-around).
+TOUKI aide à choisir, il ne remplace pas l'ambassade.
+TOUKI answers one question:
+TOUKI helps you choose, it does not replace the embassy.
+TOUKI part du passeport, pas de la destination.
+TOUKI répond à une question simple :
+TOUKI starts from the passport, not from the destination.
+Tailwind CSS 4 avec des couleurs en variables CSS :
+Tailwind CSS 4 with colors as CSS variables:
+Take a photo of an African dish:
+TanStack Query pour les appels à l'API (cache, chargement, erreurs, ancienne valeur gardée pendant un recalcul).
+Tant qu'il y a moins de 150 exemples, des règles transparentes prennent le
+Tanzania  Chipsi mayai, Vitumbua
+Tanzanie  Chipsi mayai, Vitumbua
+Taux de change  Banque centrale européenne, via Frankfurter  à la volée
+Taux de change  Frankfurter (Banque centrale européenne)  Libre
+Ten phones after the last three fish is one of the tests.
+Tesseract.js (an LSTM neural network compiled to WebAssembly) reads the photo in the browser;
+Tesseract.js (réseau de neurones
+Test sur octobre 2026 (66 771 vols jamais vus), 25 mois de données :
+Test sur septembre 2026 (563 591 vols jamais vus), entraînement sur septembre 2024 à juillet 2026, réglage sur août 2026.
+Tested on October 2026 (66,771 flights never seen before), with 25 months of data:
+Tested on September 2026 (563,591 flights never seen before), trained on September 2024 to July 2026, tuned on August 2026.
+Tests check that both languages give the same decisions.
+Tests check that both languages give the same verdicts.
+Tests check that no French is left in an English answer and that both languages give the same ranking.
+That is better, and still low:
+The "Search flights" button queries Google Flights and adds the fare to the budget.
+The 33 foods in 3D and their faces are sculpted in code from a sphere or a cube;
+The 53 African countries of the UN, except Madagascar, and 83 dishes:
+The 71 tests cover real cases:
+The 80% range contains the true price 79.8% of the time.
+The API answers in English with .
+The API tests run
+The CFA franc and the Comorian franc use their fixed parity with the euro.
+The GISMo figure comes from the paper, I did not recompute it.
+The Gambia  Gambian domoda
+The Method page of the site gives the score of each one.
+The Method page shows the latest ones, measured again every Monday.
+The agent's tests do not call Gemini.
+The app always asks you to check the amount before saving.
+The automatic evaluation asks its questions in French:
+The basket and tracked prices stay on the device, with no account.
+The causes shown are those reported by the airlines to BTS.
+The cheapest flight is not always the right one for your passport.
+The circuit that follows does not count as a loop
+The code and its comments are in French.
+The collector therefore keeps everything in memory and only writes every 20 minutes.
+The colours of the cloth are found by k-means in the OKLab space.
+The compression () stores each weight in 8 bits with one scale per channel.
+The cost on the ground is an estimate from a single reference and the national price level;
+The countries that would run short turn sad.
+The country that sells is not always the one that grows:
+The data lives in the phone's browser (IndexedDB, through Dexie):
+The data stays on the phone:
+The dishes, recipes, prices and stock are made up for the demo.
+The engine and its French and English models are served by the site itself and cached after the first use.
+The engine looks for the product sold here that covers the most, or a pair:
+The environment variables for real prices, price watches and alerts are listed in `.env.example`.
+The error is the share of plates forecast too many or too few.
+The fabrics are drawn in code and copy no existing print.
+The final version keeps it for known substitutions and only learns the rest.
+The first extract holds 20.6 million rows.
+The first scan downloads about 8 MB (engine and models):
+The forecast knows nothing about the weather or public holidays.
+The free quota is protected:
+The fuller the crate, the cheaper the product compared with its last twelve months.
+The guest orders on a phone, and the ticket drops in the kitchen at the same moment
+The idea comes from a Senegalese passport:
+The idea is attractive, the data contradicts it.
+The idea of judging each country by its disagreements comes from CEPII's BACI database;
+The kitchen gets the ticket, the pantry empties according to the recipe, and Waañ says what to buy for tomorrow.
+The language follows the
+The last month is the test set, the one before it the validation set, the rest is for
+The level of delays changes a lot from month to month in Brazil.
+The map of Brazil
+The map stays in place when
+The market publishes no origin, quality or organic label.
+The metrics are available at .
+The model  Results on the test month, accuracy of the probabilities, most useful features, causes of delays, limits.
+The model () starts from a public network (TinyViT-21M), chosen out of eleven by cross-validation.
+The model answers one question:
+The model cites  and the server renumbers as , … in order of appearance.
+The model does not answer from memory.
+The model is compared with a simple rule:
+The model knows the versions people photograph, not every family recipe.
+The model ranks flights by risk;
+The model starts from a simple rule, "the price will move as it did at this time in past years", and only learns what that rule misses:
+The more tickets, the faster the cooks work.
+The neural network runs in the browser, with no server.
+The official passages stay in French.
+The photo never leaves the phone.
+The photos () come from Wikimedia Commons, with their author and licence, through a GitHub Actions job.
+The prediction for a future flight replaces traffic and the aircraft's day with their usual values for that route, day of
+The prediction model needs data:
+The price will not move  21.7%
+The profile (passport, country of residence, visas and permits held) counts everywhere:
+The project comes from a real case:
+The ranking weighs them:
+The rules are written in plain code in  and tested on real flight paths.
+The rules are written in plain code in  and tested.
+The sales come from a real restaurant in Stuttgart, October 2013 to November 2015:
+The same product under another name?
+The screenshots below show the French version of the site.
+The screenshots show the French version of the site.
+The screenshots show the French version, run locally with the data of 22 December 2026.
+The screenshots show the French version, with real answers from the live site (Gemini 3.5 Flash-Lite, Google Flights prices of 11 December 2026).
+The server says what changed and the screen reads it again, so a dropped line never leaves a wrong screen.
+The site opens offline after a first visit.
+The site opens on 2023.
+The site says so when the harvest is known.
+The sorting () removed 1,990 images:
+The split () keeps all the photos by one photographer in the same set.
+The task is to find the real substitute among 6,653 ingredients.
+The tests replay three real arrivals recorded on the night of 11 to 12 December 2026:
+The texts are cut into passages and searched with BM25, with synonyms and a boost for the country mentioned:
+The weather build is therefore incremental:
+Their pages say so.
+These are the results of the first release.
+These are wholesale prices, in İzmir:
+These figures are from 28 December 2026.
+They are close (less than double):
+They contradict each other:
+Thieboudienne in 3D, with Turkish labels and the list of what changes
+Thiof and beyaz lahos are both Epinephelus aeneus:
+This is the case for the Spanish list.
+This one costs nothing measurable.
+TinyViT, par l'intermédiaire de timm.
+TinyViT-21M donnait 72 %.
+Tirer des lignes au hasard donnerait un intervalle trop étroit, donc je tire des trimestres entiers.
+Today  What is left for today in large type (worked out again every day from what has already been spent), then the day's slip:
+Toi ou la machine :
+Tool  What it does
+Tour supplémentaire  Une seule boucle
+Tous les objets 3D sont construits par le code (), sans fichier 3D ni image extérieure.
+Tout est calculé hors ligne, dans GitHub Actions.
+Tout se refait avec .
+Tout vient de FAOSTAT (FAO, licence CC BY 4.0) :
+Toutes les 30 secondes, la position de chaque avion dans un cadre de 2,2° × 3° autour d'Istanbul, via l'API d'OpenSky Network (ADS-B).
+Toutes les données sont publiques et reconstruites automatiquement par le workflow Données (chaque jour, ou à la main).
+Toutes les heures sont à l'heure de Brasília :
+Toutes les variables se calculent à partir du programme des vols, publié
+Trajectoire, altitude et météo d'un tour supplémentaire  Attentes par heure, minutes perdues, plus longues attentes  Version mobile
+Transaction, verrou, idempotence, et pourquoi le test de concurrence tourne aussi sur Postgres.
+Transfert d'apprentissage, surapprentissage, fuite de données entre apprentissage et test.
+Transit rules are written only once:
+Trente images par seconde au plus, aucune quand l'animation est en pause, hors de l'écran, ou que l'appareil demande moins de mouvement.
+Trente images par seconde au plus, zéro en pause ou hors de l'écran.
+Trips  Current trip, other trips, exchange rate, backup and restore (JSON).
+Trois commandes attendent déjà.
+Tuned on nine months of sales, graded on the next 252 days, never seen before.
+Turkey, only averages are published.
+Two countries, one model each:
+Two examples of what this fixes.
+Two free quotas drive the design:
+Two ingredients that share the same compounds almost never replace each other.
+Un bug qui t'a surpris ?
+Un contrôle de vitesse repère ceux dont le
+Un décor de Dakar :
+Un décor précis, celui de Dakar  Un resto sénégalais a des paniers wolof, des sous-verres et un sabar, pas un décor « africain » vague.
+Un découpage aléatoire mélangerait des vols du même jour dans
+Un envoi répété, faute de réseau, ne fait qu'une commande.
+Un exemple d'erreur corrigée ?
+Un faux modèle rejoue des tours écrits à l'avance (appels d'outils puis texte), ce qui permet de vérifier la boucle, les erreurs d'outils et les citations.
+Un gros réseau comme professeur  Le petit apprend aussi les hésitations du gros.
+Un modèle appris sur 49 044 remplacements réels donne un coup de pouce.
+Un modèle de machine learning estime le risque qu'un vol arrive avec 15 minutes de retard ou plus, et explique pourquoi.
+Un modèle seul aurait donné une réponse assurée et fausse.
+Un modèle à arbres (LightGBM)  26 %
+Un niveau par plat, un poids par jour, puis des milliers de journées tirées au hasard pour choisir la quantité.
+Un plat servi, et la serveuse l'apporte.
+Un prix de légume dépend du gel, de l'essence et des exportations, que je n'ai pas.
+Un problème trouvé en ligne ?
+Un produit  Un plat  Sur téléphone
+Un recruteur ouvre son propre restaurant d'essai en un clic, sans inscription.
+Un resto d'essai en un clic :
+Un réglage de température  Pour que « 80 % » veuille dire juste huit fois sur dix
+Un réseau plus gros (SigLIP) lui a servi de professeur pendant l'entraînement.
+Un service worker (Workbox via ) met l'application en cache ;
+Un suivi garde la langue dans laquelle il a été créé :
+Un test coupe les données à une date et vérifie que chaque indice calculé avant reste identique.
+Un test essaie neuf actions avec les identifiants d'un autre restaurant :
+Un test lance de vrais fils d'exécution en même temps, sur SQLite et sur Postgres.
+Un test vérifie que personne ne traverse une table.
+Un téléphone apparaît :
+Un verrou par ingrédient irait plus vite, mais risquerait l'interblocage
+Un verrou par restaurant  Deux commandes ne peuvent pas prendre la même dernière portion.
+Un visage posé par lancer de rayon.
+Un vrai modèle aurait besoin d'élasticités.
+Une AUC autour de 0,71 est attendue pour ce problème :
+Une boucle peut aussi venir d'un guidage radar ou d'un vol d'entraînement.
+Une classe « autre » et un seuil  Un modèle sans elle donnerait un nom de plat à une photo de chat
+Une clé par envoi  Le réseau coupe, le client renvoie :
+Une commande verrouille son restaurant le temps de prendre les ingrédients :
+Une image fixe s'affiche tout de suite, la 3D prend sa place quand elle est prête.
+Une ligne coupée ne laisse donc pas d'écran faux.
+Une maquette 3D qui dit vrai :
+Une panne que tu as trouvée en ligne ?
+Une phrase de recherche.
+Une pizza ou un chat donnent « celui-là, je ne le connais pas ».
+Une prévision de trente lignes  Aussi juste que LightGBM sur le test, et je peux l'expliquer
+Une question en anglais est traduite mot à mot avant la recherche (), puis Gemini répond en anglais.
+Une rangée de 53 boutons serait trop longue.
+Une recherche « Bastilla » ramène des papillons de nuit, « Pilau » une île.
+Une requête sur la zone coûte 1 crédit ;
+Une référence inventée est retirée et comptée comme une faute.
+Une régression softmax sur 10 indices, pas un réseau de neurones :
+Une réserve qui se tient toute seule :
+Une semaine à Madagascar :
+Une seule existe :
+Une seule fois, pour brancher le bot :
+Une tâche GitHub Actions ajoute le bulletin du jour, sauf le dimanche.
+Une tâche GitHub Actions les télécharge.
+Une tâche GitHub Actions télécharge les fichiers de la FAO chaque mois, les réconcilie, lance les tests, puis enregistre 20 petits fichiers JSON.
+Une tête qui note chaque zone  L'explication est le calcul lui-même, pas une approximation comme Grad-CAM
+Up to 30% of the total budget on the ground:
+Up-to-date figures are in the "The model" tab of the site;
+Updated every month by an automated pipeline on GitHub Actions.
+Variable  Où l'obtenir  Rôle
+Variables, calculées uniquement à partir du passé :
+Visa  Passport Index dataset
+Visa de transit exigé à Paris pour un passeport sénégalais  Documents officiels, leur état et les scores de l'évaluation  Version mobile
+Vitest and Testing Library (risk scale, airport search, formats, languages, keyboard input, prediction page with
+Vitest et Testing Library (échelle de risque, recherche d'aéroport, formats, langues, saisie au clavier, page de
+Vols  Google Flights, via SerpApi  à la demande
+Vols annulés gardés pour les statistiques mais exclus de
+Vols déroutés retirés (pas d'heure d'arrivée comparable).
+Vols intérieurs des États-Unis et du Brésil uniquement :
+Voyages  Voyage en cours, autres voyages, taux de change, sauvegarde et restauration (JSON).
+Vrais prix, suivi, alertes :
+Vérifier un lien  Colle un lien Google Flights :
+Waañ fait tourner un restaurant en direct :
+Waañ's method, thirty lines of numpy  26%
+Waañ, the whole restaurant, live
+Waañ, tout le resto en direct
+Weather  Open-Meteo, daily readings 2022 to 2024 at the main airport
+WebSocket et HTTP :
+What if a country kept everything  My plate  Phone
+What the app does
+What the assistant does
+What the project does
+What the site does
+What these figures say, and what they do not:
+What to buy at the market this week, and what to leave.
+What to buy, and how much:
+What you can do
+When a national list is not complete in the data, the app does not claim the transit is safe:
+When two are equal, what do cooks use?
+Where does our food come from?
+Where should I go?" It compares every country in the world for your passport and ranks destinations on four criteria:
+Who would lose the largest share of their purchases, and how much more would the other sellers have to export?
+Without a key, the app runs in demo mode (Istanbul → Antananarivo offers noted on Google Flights).
+Without a source, the assistant says so instead of making something up.
+Wolof baskets and glass paintings on the walls, a kora, a mortar, patterned cloth on the tables, a sabar drummer, a car rapide minibus at the door.
+Words in the headline can be changed with a click, and the page takes on the color of the food.
+Yoon ("path" in Wolof) follows 18 foods across a 3D globe, from country to country, from 1995 to 2024.
+Yoon (« chemin » en wolof) suit 18 aliments sur un globe en 3D, de pays en pays, de 1995 à 2024.
+Yoon les réconcilie () :
+Yoon prend les échanges déclarés à la FAO par tous les pays depuis 1995, corrige leurs contradictions, et les montre sur un globe où sautillent des grains.
+Yoon reconciles them ():
+You can enter your own rate (from the exchange bureau), which takes priority over the market rate.
+You or the machine:
+Zimbabwe  Sadza ne nyama
+a Senegalese passport, a Turkish residence permit, and a trip from Istanbul to Antananarivo.
+a US visa or an EU residence permit, for example, exempts you from the Schengen ATV.
+a click on the curve recomputes it.
+a country keeps everything it sells.
+a flight without a transit visa, the budget and a checklist
+a food, a country, a year.
+a list arranged like a Turkish market (balıkçı, manav, market, aktar), for 1 to 12 people.
+a sales forecast, then a trade-off between running out and throwing away.
+a travel expense notebook
+a year of prices, the forecast with its range, the cheapest months, and what to use instead.
+ainsi, le mois de test a déjà été vu un an plus tôt et le modèle peut apprendre la saisonnalité.
+aircraft in the air and events of the last 24 hours
+aircraft in the air in the area
+aircraft's 5th flight of the day is far more exposed than its first), and proximity of a public holiday.
+airline, airports, departure and arrival times, day, month, distance, scheduled duration, scheduled traffic at the airport
+airline, number, origin, destination)
+airlines that report their data (about 600,000 flights a month), with the scheduled time, the actual time, the delay, the
+airport field as a combobox (arrows, Enter, Escape), targets of at least 44 px, main airports reachable
+airport transit visa at each layover, going through immigration, change of airport, layover too long, entry at the destination.
+airports colored by share of late flights, busiest routes, flight search
+ajoute ces variables d'environnement (sur Render :
+all grains of the same shape are drawn in a single call ().
+always check before you book.
+among the 10% rated riskiest, 42.2%.
+amount, currency in one tap, category, cash or card, date, note.
+américaines qui déclarent leurs données (environ 600 000 vols par mois), avec l'horaire prévu, l'horaire réel, le retard,
+an AI travel assistant
+an aircraft can disappear for a few minutes.
+an order comes in, and guests walk in and sit down.
+an order, a finished dish or a call shows up on every screen, with nothing to reload.
+arrival delay of 15 minutes or more, the official definition of a late flight in the United States.
+articles, nomenclature, besoins nets, commande d'achat, entrée de marchandise.
+assistant IA de voyage
+attendre, envoie des alertes Telegram et calcule le budget total du voyage.
+au marché, il faut ajouter la marge du marchand.
+aucun appel de dessin en plus.
+aucun arrondi qui dérive, contrairement aux nombres à virgule
+aucune base publique ne décrit le guedj, le ndolé ou l'injera.
+aucune image n'est envoyée.
+aucune image à télécharger, aucun droit à demander
+aucune méthode ne descendra à 5 %.
+aujourd'hui, Saf couvre 53 pays de cuisine, mais un seul pays où faire ses courses.
+aujourd'hui, saisie, ticket lu, dépenses, bilan, voyages, nouveau voyage
+autorisation électronique 0,9 ;
+avec lui, la plupart des comparateurs proposent des pays où l'on ne peut pas entrer sans passer des semaines à l'ambassade.
+avions en vol dans la zone
+avions en vol et événements des dernières 24 heures
+aéroports colorés selon leur taux de retard, routes les plus fréquentées, recherche d'un vol
+between announced risk and actual delays drops from 3.2 to 2.1 points.
+billets séparés à Dubaï, escale de 19 h 40, dispense grâce à un visa américain, décodage d'un vrai lien Google Flights…
+bloque les appels au-delà, le nombre de suivis actifs est limité () et un relevé manuel n'est possible
+both languages, side by side in the code
+boucles, remise des gaz, piste d'atterrissage.
+browser, the choice is kept, and  opens the site in English.
+by hour, by day, longest holds, weather and traffic comparisons
+c'est le problème du marchand de journaux.
+cache après le premier usage.
+calculations, texts, grammar of country names
+calculs, textes, grammaire des noms de pays
+cancellation and the cause of the delay.
+ce jour de la semaine et cette heure.
+ce que lit le site, sans numpy ni scikit-learn
+ce qui est suivi
+ce vol sera-t-il en retard ?
+celles des plats turcs sont des quantités familiales.
+chacun vaut le même nombre de tonnes.
+champ d'aéroport en combobox (flèches, Entrée, Échap), cibles d'au moins 44 px, aéroports
+chaque destination placée dans sa direction depuis la ville de départ, à sa distance à vol d'oiseau.
+chaque nombre de la phrase doit venir des données.
+chaque passage complète les pays manquants jusqu'au quota, et  liste ceux qui restent.
+chaque plat vendu retire ses ingrédients, le lot le plus près de périmer d'abord.
+chaque question à la base fait l'aller-retour.
+chaque écran choisit ce qu'elle montre.
+chargement peut prendre une minute si elle dormait).
+choisir un plat, sans encore l'envoyer.
+cinq destinations classées et la rose des distances
+code a été réattribué, qui seraient mal placés sur la carte.
+collection uses 2,880 a day, and the site keeps the rest for the live map (one request a minute at most, cached).
+commandes par QR code, cuisine en direct, stock par lots, rôles et isolation des comptes.
+compagnie, aéroports, heure de départ et d'arrivée, jour, mois, distance, durée prévue,
+compagnie, numéro, départ, arrivée)
+corrige ce qui ne te ressemble pas.
+d'accueil et s'ouvre sans réseau.
+d'entraînement (6 millions de vols tirés au hasard parmi 13,5).
+days before departure, price against the observed minimum and median, 7 and 14-day trend, volatility, month and weekday of departure.
+de l'API tournent sur des données factices au format BTS (), où les retards suivent des
+delays by hour, most frequent destinations
+derniers mois, puis le modèle est réentraîné avec ces mois.
+des 10 % jugés les moins risqués aux 10 % les plus risqués, le taux de retard réel monte de
+des clients entrent et s'assoient, la serveuse apporte les plats, les cuisiniers remuent et grillent
+des marchés, des portraits, et tout ce qui porte le même nom qu'un plat.
+des semaines avant le départ :
+describes a static site for Render (New, then Blueprint).
+dessiner mille copies d'un objet en un seul ordre à la carte graphique.
+dix photos que le modèle n'a jamais vues, à deviner avant lui.
+do I need a transit visa for this layover, how much is the visa for my destination, what is the cheapest flight without a transit visa, how much will the trip cost.
+do it once with a network before you leave.
+durée maximale d'un passage de construction de la météo (150 par défaut)
+durée réelle des escales calculée avec les fuseaux horaires, billets séparés, retour.
+décrit un site statique pour Render (New, puis Blueprint).
+départ, arrivée, date, heure, compagnie.
+dépenses, total, et deux repères sur le voyage (reste total, budget par jour ensuite).
+each destination sits in its direction from the departure city, at its straight-line distance.
+each dish sold removes its ingredients, starting with the batch closest to its date.
+each run fills in missing countries until the quota is reached, and  lists what is left.
+each screen chooses what it shows.
+each training run ( in the
+elle affiche « À vérifier ».
+elle ne mesure pas encore les réponses en anglais.
+elle s'installe sur l'écran
+elle se déploie telle quelle sur Render, Railway, Fly.io ou Google Cloud Run.
+elles sont calculées dans GitHub Actions et servies comme des fichiers.
+elles sont remises à l'heure locale de chaque aéroport.
+embassy visa 0.2 (left out unless requested).
+en anglais, seuls leurs textes sont remplacés ().
+en local, les phrases d'explication sont celles construites sans IA.
+en place quand on change d'écran ;
+est réglée sur le mois précédent, et le niveau général des retards varie d'un mois à l'autre (graphique dans l'onglet
+et  (les deux langues ;
+every number in the sentence must come from the data, in both languages.
+everything the globe shows also exists as text, the keyboard is enough, animations stop when the system asks for it, and the contrast of every color is tested.
+expenses, total, and two figures for the trip (total left, budget per day afterwards).
+export a backup before you change devices.
+exporte une sauvegarde avant de changer d'appareil.
+facteur de conversion PPA (PA.NUS.PPP) divisé par le taux de change officiel (PA.NUS.FCRF)
+facteurs lisibles (« Heure de départ », « Journée de l'avion », « Trafic au départ »…).
+faut-il un visa de transit pour cette escale, combien coûte le visa du pays d'arrivée, quel est le vol le moins cher sans visa de transit, combien coûtera le voyage.
+five ranked destinations and the distance rose
+flat, well lit, no folds.
+flight path, other events of the flight, METAR at the time
+for API calls (cache, loading, errors, previous value kept while recomputing).
+français et anglais sont servis par le site lui-même (, copiés depuis  au build) et gardés en
+français, anglais et turcs (, , , ), de la date et de la devise (Ar, ₺, €, FCFA…).
+from the 10% rated safest to the 10% rated riskiest, the actual share of late flights climbs from
+fufu, banku et ugali sont trois pâtes blanches.
+gardé sur le téléphone.
+guests walk in and sit down, the waitress brings the plates, the cooks stir and grill
+here each one was given the name of a dish.
+huile et paprika doux pour l'huile de palme rouge.
+ici, chacun a reçu le nom d'un plat.
+il compare des rôles.
+il faut un seul serveur.
+il n'y a rien à remplacer.
+il ne dit pas
+il relit tout à la reconnexion
+il s'améliore à mesure que les suivis accumulent des relevés.
+il suffit alors de relancer le workflow à la main.
+ils améliorent le score mais ne sont connus qu'au dernier moment.
+ils ne se gênent pas entre eux.
+ils sont convertis en code IATA (GRU).
+in English, only their texts are replaced ().
+in advance can predict.
+in that hour and that day, position of the flight in the aircraft's day (a delay spreads from one flight to the next:
+ingredients, recipes and compounds.
+ingrédients, recettes et composés.
+is set on the previous month, and the overall level of delays changes from one month to the next (chart in the "The model"
+it does not measure the English answers yet.
+it does not say which one will be late.
+it improves as watches collect readings.
+it says "To check".
+its Telegram alerts are sent in that language.
+its share of late flights, its delays by departure hour, and its most frequent destinations, drawn on the map.
+je l'ai appris en voyant une foule dans mes essais.
+jeu de données construit et trié à partir de Wikimedia Commons, réseau affiné et compressé de 83 à 21 Mo, exécuté dans le navigateur.
+jour même, qu'aucune information connue à l'avance ne peut prévoir.
+jours avant le départ, prix rapporté au minimum et à la médiane observés,
+keep it, unless it is an isolated and impossible spike, when the seller neither harvested nor bought that much.
+keeps only the useful part of the FAO files
+l'ANAC, l'aviation civile brésilienne).
+l'annulation et la cause du retard.
+l'apprentissage tient sur la machine gratuite de GitHub Actions, et chaque poids se lit.
+l'entraînement et le test, et gonflerait les résultats.
+l'entraînement sur la validation, puis calibration isotonique sur ce même mois pour que « 30 % » veuille dire 30 %.
+la base indique sa date () et chaque vérification cite sa source.
+la collecte en utilise 2 880 par jour, le site garde le reste pour la carte en direct (une requête par minute au plus, mise en cache).
+la date de lecture de chaque source est affichée, et le moteur signale « à vérifier » ou « probablement requis » quand les sources se contredisent.
+la durée des escales est vérifiée avec la recherche en direct ou en saisie manuelle.
+la fiche d'un pays, avec la météo des douze mois
+la liste commune UE et les listes nationales (France, Pays-Bas, Allemagne, Espagne, Belgique…) ;
+la matrice détaillée des échanges et les récoltes.
+la maximale moyenne du mois doit tomber entre 20 et 29 °C (26 à 33 °C avec « la chaleur », 14 à 22 °C avec « la fraîcheur ») ;
+la météo est celle de l'aéroport principal, pas de tout le pays.
+la même vente vue par les deux pays.
+la plupart des ingrédients existent ici sous un autre nom, et quelques-uns manquent.
+la plus grande part des retards vient de la météo et d'incidents du
+la première ouverture peut prendre 30 à 50 secondes si le site était en veille)
+la première visite réveille le serveur)
+la première visite réveille le serveur, compte jusqu'à une minute)
+la prévision, calculée hors ligne
+la racine du produit.
+la rangée montre les pays d'une région, et le bouton « 53 pays » ouvre la liste complète, où l'on peut écrire « Ghana » ou « tajine ».
+la réponse complète et ses sources
+la somme est linéaire.
+la variable « journée de l'avion » n'existe pas dans ce modèle.
+layover length is checked with the live search or manual entry.
+le  construit le site React puis le sert avec l'API (Render, offre gratuite), avec les mêmes trois variables d'environnement.
+le  à la racine sert le site et l'API sur le même port.
+le 5ᵉ vol de la journée d'un avion est bien plus exposé que le premier), et proximité d'un jour
+le Code des visas de l'UE ;
+le bilan ne bouge pas quand les cours changent.
+le bol, la fiche d'un ingrédient, les courses et l'écran à montrer au vendeur
+le bon tombe à l'instant.
+le chiffre final est donc un peu optimiste, il faudrait un nouveau jeu de test pour le confirmer.
+le client commande avec le QR code de sa table, la cuisine reçoit, le stock baisse selon la recette.
+le coût d'une journée part d'un repère sourcé, 23 € en petit budget et 41 € en confort à Madagascar (Le Mag Voyage), ajusté au niveau des prix de chaque pays.
+le gain est réel mais modeste (227 plats justes au lieu de 218 sur 280), donc la limite, ce sont les photos.
+le gain vient au-delà.
+le globe, les formes et les trajets
+le ministère espagnol des Affaires étrangères ;
+le montant avant d'enregistrer.
+le montant, la date, la devise et le commerce se remplissent seuls, avec la photo et ce qui a été trouvé pour vérifier.
+le nom du plat, son histoire, et une nappe en wax tissée avec les couleurs de la photo
+le paramètre  (Protocol Buffers en base64) est décodé pour retrouver vols, escales et compagnies, puis chaque escale est analysée.
+le plus court chemin entre deux points d'une sphère.
+le plus grave devient le verdict (le « tampon ») :
+le premier chargement peut prendre une minute.)
+le prix affiché est celui de l'aller-retour.
+le prix suivi est le
+le prix va-t-il baisser d'au moins 5 % dans les 7 prochains jours ?
+le taux de retard historique de la compagnie à l'heure de départ.
+le tourner, séparer les ingrédients, toucher le poisson pour ouvrir sa fiche, passer de « Au pays » à « Ici, en Turquie ».
+le téléchargement va doucement et reprend où il s'est arrêté.
+le téléphone suit tout seul, et la serveuse porte vraiment l'assiette.
+le vendeur ne doit avoir ni récolté ni acheté autant.
+le visa, le budget, la météo du mois choisi et la sécurité.
+le workflow  utilise les secrets du dépôt ,  et .
+lequel sera en retard.
+les Pays-Bas revendent du cacao et des oranges.
+les achats qui disparaissent, avant que les prix bougent.
+les consulats d'Espagne se contredisent sur certains pays, dont le Sénégal, affichés « probablement requis ») ;
+les destinations classées, avec leurs critères et leurs explications
+les deux déclarations, puis les fichiers du site
+les dispenses (visa Schengen, titres de séjour…) et les aéroports allemands sans zone de transit.
+les distances y ressemblent à ce que voit l'œil.
+les faire relire par quelqu'un qui les cuisine.
+les gens sont faits de boules et de cônes, et leurs gestes de quelques sinus.
+les jours de pluie retirent jusqu'à 70 % de la note.
+les motifs et les couleurs du wax viennent de la photo.
+les pâtes blanches (fufu, banku, ugali) se confondent, et le yassa manque d'exemples.
+les recherches sont mises en cache 6 heures, un plafond mensuel ()
+les réponses justes ;
+les réponses sourcées ;
+les rôles étaient trop vagues.
+les tarifs de l'e-visa malgache ;
+les textes du site, les explications et les erreurs renvoyées par l'API.
+les vols aller-retour, à la demande (quota gratuit limité)
+les vrais prix exigent un compte Duffel activé.
+les États-Unis (données du ministère américain des Transports) et le Brésil (données de
+leur score peut beaucoup bouger.
+leurs données publiques donnent l'heure réelle de chaque vol.
+level 1 scores 1;
+level 4 is left out;
+light and dark mode, choice kept in the browser.
+loops, go-around, landing runway.
+manque et où l'on paie en espèces dans la monnaie locale, par exemple une semaine à Madagascar en ariary avec un budget
+markets, portraits, and everything that shares its name with a dish.
+marse-i40c.onrender.com (hébergement gratuit :
+mes deux premières versions faisaient moins bien qu'elle (27,0 puis 28,6).
+minute if it was asleep).
+mode clair et mode sombre, choix gardé dans le navigateur.
+modèles à essayer dans l'ordre ;
+moins cher parmi les vols sans visa de transit pour le passeport du voyageur.
+montant, devise en un geste, catégorie, espèces ou carte, date, note.
+months, and the model is then retrained with those months.
+montrer ce qui manque et pourquoi.
+most delays come from weather and same-day incidents, which nothing known
+moteur de remplacement d'ingrédients combinant règles et modèle appris sur 49 000 paires, 54,3 % de bonnes réponses dans les 10 premières parmi 6 653 ingrédients, bol 3D interactif, usage hors ligne, tests et déploiement Docker automatisés.
+my first two versions did worse (27.0, then 28.6).
+navigateur, le choix est gardé, et  ouvre le site en anglais.
+ne garde que l'utile des fichiers de la FAO
+neon.tech, Postgres gratuit  Garde les suivis et l'historique (le disque de Render est effacé à chaque redéploiement)
+neuf fois « introuvable ».
+niveau 1 vaut 1 ;
+niveau 2, 0,7 ;
+niveau 3, 0,3 ;
+niveau 4 écarté ;
+no image is sent.
+no public database describes guedj, ndolé or injera.
+no sign-up, already busy, deleted after 48 hours.
+nombre de vols), les routes les plus fréquentées, et la recherche d'un vol :
+noms scientifiques et noms courants.
+nothing goes to a server.
+number of flights), the busiest routes, and a flight search:
+oil and sweet paprika for red palm oil.
+on croit le pays qui est d'habitude d'accord avec ses partenaires.
+on la garde, sauf si c'est un pic isolé et impossible, quand le vendeur n'a ni récolté ni acheté autant.
+on synthetic data in the BTS format (), where delays follow known rules that the model has to
+one row per domestic flight of the U.S.
+one row per flight, released about four weeks after the end of the month.
+one sentence, large, in Turkish, which the phone can read aloud.
+origin, destination, date, time, airline.
+ou quand le conseil passe à « Acheter maintenant ».
+où partir avec ton passeport
+paniers wolof et peintures sous verre aux murs, kora, mortier, pagnes sur les tables, un joueur de sabar, un car rapide devant la porte.
+par défaut, les modèles Flash disponibles pour la clé, Flash-Lite en premier (le plus rapide sur l'offre gratuite)
+par heure, par jour, plus longues attentes, comparaisons météo et trafic
+parcourt la route de la prédiction.
+parmi les 10 % jugés les plus risqués, 42,2 %.
+pas de numpy en production.
+passage obligatoire par l'immigration, changement d'aéroport, escale trop longue, entrée à destination.
+passeports, villes de départ, monnaies, envies, mois
+peut donc être écarté (exemple réel :
+plus la pile est haute, plus le plat devrait se vendre
+pour chaque année de test, il n'a vu que ce qui précède.
+pourquoi pas la même méthode.
+predicting a cancellation is a different problem.
+principaux atteignables au clavier, animations coupées si le système le demande.
+prix chaque jour en ne gardant que les vols possibles avec ce passeport, prédit s'il vaut mieux acheter maintenant ou
+propage d'un vol à l'autre :
+prédiction avec une API simulée).
+prédire une annulation est un autre problème.
+pytest for the reconciliation, Vitest and Testing Library for the site, on the real data.
+pytest pour la réconciliation, Vitest et Testing Library pour le site, sur les vraies données.
+période la plus récente) et comparé à une référence naïve (classe majoritaire).
+qu'attend Excel dans chaque langue.
+qu'une escale dans l'espace Schengen peut exiger un visa de transit aéroportuaire (VTA), même sans sortir de l'aéroport.
+que toutes les 6 heures.
+questions par adresse IP et par tranche de 10 minutes (15 par défaut)
+qui parle quand, et ce qui se passe à la coupure.
+qui tourne en rond au-dessus d'Istanbul
+rainy days take away up to 70% of the score.
+range les pièces sans qu'elles se chevauchent.
+readable factors ("Departure time", "Aircraft's day", "Departure traffic"…).
+real layover length worked out with time zones, separate tickets, return.
+real price series by route and departure date (history given by Google Flights, plus daily readings).
+reassigned, which would be misplaced on the map.
+recalculés à chaque entraînement ( dans la release
+recent events, with their flight paths
+recherches de vols par jour (10 par défaut)
+recherches par adresse IP et par tranche de 10 minutes (30 par défaut)
+refuse un texte oublié).
+regular domestic passenger flights are kept.
+relais (indicateur de Google, proximité du départ, tendance), et l'interface indique quelle méthode a été utilisée.
+remplacements racontés par des cuisiniers.
+repérage de la ligne de total (« TOTAL »,
+restart the workflow by hand if that happens.
+results, accuracy of the probabilities, features, causes of delays
+retard à l'arrivée de 15 minutes ou plus, la définition officielle d'un vol en retard aux États-Unis.
+retards selon l'heure, destinations les plus fréquentes
+retélécharge et compacte les jeux de données.
+rien ne part sur
+risque annoncé et retards réels passe de 3,2 à 2,1 points.
+rotate it, separate the ingredients, tap the fish to open its card, switch from "Back home" to "Here, in Turkey".
+règles connues que le modèle doit retrouver.
+régime de visa, niveau de sécurité et date de l'avis, maximales des douze mois, budget sur place.
+résultats, justesse des probabilités, variables, causes des retards
+saf-33ka.onrender.com (hébergement gratuit :
+sans inscription, déjà rempli, effacé après 48 heures.
+sans visa 1 ;
+savoir expliquer chaque indice.
+scientific and common names.
+searches are cached for 6 hours, a monthly cap blocks further calls, and the number of active watches is limited.
+sellers add their margin.
+serpapi.com, offre gratuite :
+ses alertes Telegram partent dans cette langue.
+seulement si le frontend est servi ailleurs.
+si elle est presque nulle, le site dit que ce sont des reventes.
+six have a pattern of their own, the others a pattern in the colours of their flag.
+six ont un motif à eux, les autres un motif aux couleurs de leur drapeau.
+some countries have not reported yet.
+son taux de retard, ses retards selon l'heure de départ, ses destinations les plus fréquentes, tracées sur la carte.
+state of the database and the collector
+substitutions reported by cooks.
+séries de prix réelles par route et date de départ (historique fourni par Google Flights + relevés quotidiens).
+taux de retard de la compagnie à cette heure  0,604  0,255  0,148
+taux de retard de la compagnie à cette heure  0,650  0,327  0,168
+ten photos the model has never seen, to guess before it does.
+tendance sur 7 et 14 jours, volatilité, mois et jour de la semaine du départ.
+test, and inflate the results.
+tests, Docker image build, and model retraining on demand ().
+tests, construction de l'image Docker, et réentraînement du modèle à la demande ().
+the  builds the React site, then serves it with the API (Render, free plan), with the same three environment variables.
+the  parameter (Protocol Buffers in base64) is decoded to find flights, layovers and airlines, then each layover is checked.
+the  serves the site and the API on the same port.
+the  workflow uses the repository secrets ,  and .
+the "aircraft's day" feature does not exist in this model.
+the Brazilian civil aviation agency).
+the Netherlands resells cocoa and oranges.
+the United States (U.S.
+the airline's historical share of late flights at the departure hour.
+the airline's share of late flights at that hour  0.604  0.255  0.148
+the airline's share of late flights at that hour  0.650  0.327  0.168
+the amount, date, currency and shop fill in by themselves, with the photo and what was found so you can check.
+the average high of the month should fall between 20 and 29 °C (26 to 33 °C with "warm weather", 14 to 22 °C with "cool weather");
+the bowl, an ingredient card, the shopping list and the screen to show the seller
+the cost of a day starts from a sourced reference, €23 on a small budget and €41 in comfort in Madagascar (Le Mag Voyage), adjusted to each country's price level.
+the data shows its date and each check cites its source.
+the detailed trade matrix and harvests.
+the first load can take 30 to 50 seconds if the site was asleep)
+the first load can take a
+the first load can take a minute.)
+the first visit wakes the server up)
+the first visit wakes the server up, allow up to a minute)
+the followed price is the lowest among flights without a transit visa for the traveller's passport.
+the forecast, computed offline
+the globe, the shapes and the paths
+the most serious one becomes the verdict (the "stamp"):
+the name of the dish, its story, and a wax-print cloth woven from the colours of the photo
+the reading date of each source is shown, and the engine says "to check" or "probably required" when sources contradict each other.
+the row shows the countries of one region, and the "53 countries" button opens the full list, where you can type "Ghana" or "tagine".
+the site's text, the explanations and the errors returned by the API.
+the test month has already been seen a year earlier, so the model can learn seasonality.
+the two reports, then the files for the site
+the wax-print patterns and colours come from the photo.
+the weather is that of the main airport, not of the whole country.
+the week and hour.
+their public data give the actual time of each flight.
+their score can move a lot.
+there is nothing to replace.
+they are converted to IATA codes (GRU).
+they are converted to the local time of each airport.
+they are recomputed at
+they improve the score but are only known at the last minute.
+thieboudienne, attiéké, injera, ndolé, koshari, ugali, bunny chow and more.
+thieboudienne, attiéké, injera, ndolé, koshari, ugali, bunny chow, etc.
+this is why the roles come first.
+this version is much simpler.
+those for the Turkish dishes are home-cooking quantities.
+three gradient-boosted tree models (scikit-learn) for the low, middle and high ends of the range, whose width is calibrated on the previous year.
+three.js chargé à part.
+three.js, sans aucun modèle à télécharger :
+ticket à plat, bien éclairé, sans pli.
+today, new expense, scanned receipt, expenses, report, trips, new trip
+tous les grains d'une même forme sont dessinés en un seul appel ().
+tout ce que montre le globe existe en texte, le clavier suffit, les animations s'arrêtent si le système le demande, et le contraste de chaque couleur est testé.
+trafic prévu à l'aéroport dans l'heure et dans la journée, rang du vol dans la journée de l'avion (un retard se
+training (6 million flights sampled from 13.5 million).
+trajectoire, autres événements du vol, METAR du moment
+transit à Paris et Amsterdam avec un passeport sénégalais (VTA requis), aéroport allemand sans zone de transit,
+trois arbres boostés (scikit-learn) pour le bas, le milieu et le haut de la fourchette, dont la largeur est réglée sur l'année précédente.
+trop pour un téléphone.
+trust the country that usually agrees with its partners.
+un aliment, un pays, une année.
+un an de prix, la prévision avec sa fourchette, les mois où il est le moins cher, et quoi prendre à la place.
+un avion peut disparaître quelques minutes.
+un clic sur la courbe recalcule.
+un fichier compressé d'environ 500 Ko contient vingt ans de prix.
+un format commun qui permet d'entraîner avec PyTorch et d'exécuter dans un navigateur.
+un morceau de réponse, avec ses citations déjà renumérotées
+un mot de passe perdu ne se récupère pas.
+un passeport sénégalais, un titre de séjour turc, et un voyage Istanbul → Antananarivo.
+un pays garde toute sa production.
+un petit programme lit une ligne par plat, pose les plus grandes pièces d'abord le long d'une spirale, et garde la première place libre.
+un restaurant de Stuttgart, 765 jours, licence libre.
+un tampon de visa, une carte de vol, un budget, une liste à cocher ou des questions de suivi
+un visa américain ou un titre de séjour UE dispense par exemple du VTA Schengen.
+une chaîne aléatoire de ton choix  Vérifie que les messages viennent bien de Telegram
+une commande, et des clients entrent et s'assoient.
+une commande, un plat prêt ou un appel arrivent sur tous les écrans, sans rien recharger.
+une ligne par vol intérieur des compagnies
+une ligne par vol, publiée environ quatre semaines après la fin du mois.
+une liste rangée comme un marché turc (balıkçı, manav, market, aktar), pour 1 à 12 personnes.
+une partie des pays n'a pas encore déclaré.
+une phrase en grand, en turc, que le téléphone peut lire à voix haute.
+une pile d'assiettes par plat.
+une prévision des ventes, puis un calcul entre le risque de manquer et celui de jeter.
+une seule commande quand même (idempotence)
+une vérification en cours ou terminée, affichée dans « Ce que j'ai vérifié »
+validation set, then isotonic calibration on that same month so that "30%" means 30%.
+visa 30 %, budget 25 %, météo 25 %, sécurité 20 %.
+visa 30%, budget 25%, weather 25%, safety 20%.
+visa d'ambassade 0,2 (écarté sauf demande).
+visa de transit aéroportuaire à chaque escale,
+visa on arrival 0.85;
+visa rules, safety level and advisory date, highs for the twelve months, cost on the ground.
+visa à l'arrivée 0,85 ;
+visa, budget, weather in the chosen month and safety.
+visibility, crosswind on the best aligned runway, thunderstorms.
+visibilité, vent de travers sur la piste la mieux orientée, orages.
+voilà pourquoi les rôles passent avant lui.
+voir le tableau de configuration plus haut ;
+vol Ethiopian via Addis-Abeba (OK), Aegean + Ethiopian via Athènes (à vérifier),
+vol sans visa de transit, budget et liste avant le départ
+vérifie toujours avant de réserver.
+weather nor the previous flight's delay is used:
+what the site reads, without numpy or scikit-learn
+where to go with your passport
+white doughs (fufu, banku, ugali) get mixed up, and yassa lacks examples.
+who is circling over Istanbul
+will the price drop by at least 5% in the next 7 days?
+will this flight be late?
+with it, most comparison sites suggest countries you cannot enter without spending weeks on an embassy application.
+with the keyboard, animations turned off when the system asks for it.
+y renvoie une promesse, et React prend ce que renvoie un effet pour une fonction de nettoyage.
+« Ajouter à l'écran d'accueil » pour l'installer comme une appli).
+« Bastilla » est aussi un papillon de nuit, « Pilau » une île de Tunisie.
+« Encaisser » note le paiement, mais aucun argent ne circule.
+« Et si » montre le premier choc.
+« Et si », c'est un modèle économique ?
+« Je pars d'Istanbul en avril pour 7 jours avec 60 000 TRY en tout », plus des envies (la mer, la chaleur, la fraîcheur, pas trop loin).
+« Je pars de telle ville, tel mois, pour tant de jours, avec tel budget.
+« Lan la ?
+« Le modèle »).
+« Le plus fréquent » est une règle simple et très solide :
+« Le prix ne bougera pas » et « comme les autres années ».
+« Saf » veut dire « savoureux » en wolof.
+« Se trouve en Turquie » ne veut pas dire « dans ton quartier ».
+« Waañ » veut dire « la cuisine » en wolof.
+« où j'ai regardé » montre donc exactement le calcul.
+» Il compare tous les pays du monde pour ton passeport et classe les destinations selon quatre critères :
+» veut dire « c'est quoi ?
+À chaque relevé, tous les vols trouvés passent dans le moteur de règles :
+À relire avant un entretien
+À rôle égal, que font les cuisiniers ?
+À une ou deux semaines, Marsé ne fait pas mieux que « le prix ne bougera pas ».
+À une ou deux semaines, je ne fais pas mieux que « rien ne bouge » ;
+Ça valait le coup ?
+Écrire ses passages dans , une section  par passage.
+Éthiopie  Doro wat, Misir wat, Atakilt wat
+à faire une fois avec du réseau avant le départ.
+état de la base et du collecteur
+événements récents, avec les trajectoires
+“Bastilla” is also a moth, “Pilau” an island in Tunisia.
+“Lan la?” means “what is it?” in Wolof.
+“Take payment” records a payment, but no money moves.
+“Waañ” means “the kitchen” in Wolof.
