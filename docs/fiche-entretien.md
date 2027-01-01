@@ -56,4 +56,4 @@ Gaïndé lit le journal d'un site web, reconnaît les attaques et les explique �
 
 ## Ligne pour le CV
 
-**Gaïndé**, détection d'attaques web dans les journaux de serveur (Python, scikit-learn, TypeScript, React, Web Worker) : modèle explicable de 229 Ko exécuté dans le navigateur, entraîné sur 907 814 requêtes après avoir trouvé et retiré une fuite de données. 85,5 % des attaques de l'OWASP Core Rule Set détectées sur des règles jamais vues, contre 18,5 % pour des motifs classiques.
+**Gaïndé** (https://gainde.onrender.com), détection d'attaques web dans les journaux de serveur (Python, scikit-learn, TypeScript, React, Web Worker) : modèle explicable de 229 Ko exécuté dans le navigateur, entraîné sur 907 814 requêtes après avoir trouvé et retiré une fuite de données. 85,5 % des attaques de l'OWASP Core Rule Set détectées sur des règles jamais vues, contre 18,5 % pour des motifs classiques.

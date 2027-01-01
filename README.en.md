@@ -1,5 +1,7 @@
 # Gaïndé, the restaurant's guard
 
+**Try it: https://gainde.onrender.com/?lang=en**
+
 [Français](README.md)
 
 A website writes every visit in a file, the log. Nobody reads it, which is a shame: burglars leave their tracks there. Gaïndé reads it for you, spots the attacks and explains them in plain words. “Gaïndé” means “lion” in Wolof.
