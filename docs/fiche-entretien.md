@@ -9,7 +9,7 @@ Gaïndé lit le journal d'un site web, reconnaît les attaques et les explique �
 1. **La porte** : cliquer sur « Visiteur suivant ». Montrer le passage surligné, puis les trois réponses : ce qu'il a demandé, ce qu'il voulait, quoi faire.
 2. **Mon journal** : couper le wifi, puis « Choisir un fichier ». Ça marche quand même.
 3. **Le rapport** : sept visiteurs louches, et d'abord les demandes auxquelles le site a répondu.
-4. **La méthode** : taper `/recherche?q=l'été`, puis `/menu?plat=1' OR 1=1 --`. Le fond change de couleur.
+4. **La méthode** : taper `/recherche?q=l'été`, puis `/menu?plat=1' OR 1=1 --`. La nuit vire au rouge quand c'est une attaque.
 
 ## Les choix, et pourquoi
 
