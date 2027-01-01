@@ -1,0 +1,709 @@
+:root {
+  --encre: #35122e;
+  --jaune: #ffdc4f;
+  --fond: #bde5df;
+  --titre: "Gabarito Variable", "Gabarito", system-ui, sans-serif;
+  --cote: clamp(20px, 4.5vw, 64px);
+  color: var(--encre);
+  font: 500 19px/1.5 "Nunito Sans Variable", "Nunito Sans", system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+:root[data-ton="danger"] {
+  --fond: #ff8b6a;
+}
+html {
+  background: var(--fond);
+  transition: background-color 0.6s ease;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100svh;
+  overflow-x: clip;
+}
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--titre);
+  margin: 0;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(42px, 4.5vw, 64px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+h2 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+h3 {
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+p {
+  margin: 0;
+}
+ul,
+ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+a {
+  color: inherit;
+  font-weight: 800;
+  text-decoration: none;
+}
+button,
+input,
+textarea {
+  color: inherit;
+  font: inherit;
+}
+button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  padding: 0;
+}
+:focus-visible {
+  border-radius: 8px;
+  outline: 3px solid var(--encre);
+  outline-offset: 4px;
+}
+mark {
+  background: var(--jaune);
+  border-radius: 8px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  color: var(--encre);
+  font-weight: 700;
+  padding: 2px 8px;
+}
+
+/* La barre du haut */
+.barre {
+  align-items: center;
+  display: flex;
+  gap: 12px 24px;
+  justify-content: space-between;
+  min-height: 72px;
+  padding: 8px var(--cote);
+}
+.logo {
+  font: 800 24px/30px var(--titre);
+}
+.barre nav,
+.langues {
+  display: flex;
+}
+.barre nav {
+  gap: 4px 20px;
+}
+.barre nav a,
+.langues button {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 44px;
+  padding: 0 6px;
+  text-align: center;
+}
+/* Le mot en gras réserve sa place : rien ne bouge quand on change de page */
+.barre nav a::after,
+.langues button::after {
+  content: attr(data-mot);
+  display: block;
+  font-weight: 900;
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+}
+.barre nav a[aria-current],
+.langues [aria-pressed="true"] {
+  font-weight: 900;
+}
+.langues button {
+  font-size: 16px;
+}
+
+/* Les boutons */
+.boutons {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+.bouton {
+  background: var(--encre);
+  border-radius: 26px;
+  color: #fff;
+  display: inline-block;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 24px;
+  padding: 14px 28px;
+  transition: transform 0.15s ease;
+}
+.bouton:active {
+  transform: scale(0.97);
+}
+.bouton:focus-visible {
+  border-radius: 26px;
+}
+.bouton:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.discret {
+  font-size: 18px;
+  font-weight: 800;
+  min-height: 44px;
+  padding: 0 8px;
+}
+.passage {
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* La porte */
+.porte {
+  --haut: min(640px, 100svh - 72px - 96px);
+  align-items: center;
+  column-gap: clamp(24px, 4vw, 64px);
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr) minmax(380px, 440px);
+  grid-template-rows: 1fr auto;
+  padding: 0 var(--cote) 24px;
+}
+.scene {
+  height: max(420px, var(--haut));
+  position: relative;
+}
+.gardien {
+  aspect-ratio: 3 / 4;
+  position: relative;
+}
+.scene .gardien {
+  bottom: 0;
+  height: 100%;
+  position: absolute;
+  right: 0;
+  z-index: 1;
+}
+.gardien img {
+  height: 100%;
+  left: 0;
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  transition: opacity 0.25s ease 0.1s;
+  width: 100%;
+}
+.gardien img[data-ici] {
+  opacity: 1;
+  transition-delay: 0s;
+  z-index: 1;
+}
+.vapeur {
+  animation: vapeur 3.6s ease-out infinite;
+  background: #fff;
+  border-radius: 50%;
+  bottom: 22%;
+  filter: blur(5px);
+  height: 3%;
+  left: 70%;
+  opacity: 0;
+  position: absolute;
+  width: 4%;
+  z-index: 2;
+}
+.vapeur:nth-of-type(2) {
+  animation-delay: 1.2s;
+}
+.vapeur:nth-of-type(3) {
+  animation-delay: 2.4s;
+}
+@keyframes vapeur {
+  15% {
+    opacity: 0.55;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-60%, -420%) scale(2.2);
+  }
+}
+.visiteur {
+  --x: 0;
+  bottom: 1%;
+  height: 50%;
+  left: 0;
+  position: absolute;
+  transform: translateX(var(--x));
+  transition: transform 1.1s linear;
+  width: clamp(110px, 24%, 210px);
+  z-index: 2;
+}
+.visiteur img {
+  display: block;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom;
+  transform-origin: 50% 100%;
+  width: 100%;
+}
+.visiteur[data-place="0"] {
+  --x: 112%;
+  z-index: 3;
+}
+.visiteur[data-place="1"] {
+  --x: 22%;
+}
+.visiteur[data-place="2"] {
+  --x: -62%;
+}
+.visiteur[data-place="3"] {
+  --x: -170%;
+}
+/* Le client entre : il passe derrière le gardien et disparaît par la porte */
+.visiteur[data-parti="entre"] {
+  --x: 205%;
+  opacity: 0;
+  transition:
+    transform 1.1s linear,
+    opacity 0.45s ease 0.55s;
+  z-index: 0;
+}
+/* Le voleur s'enfuit, devant tout le monde */
+.visiteur[data-parti="fuit"] {
+  --x: -330%;
+  transition: transform 1.05s cubic-bezier(0.5, 0, 0.9, 0.6);
+  z-index: 4;
+}
+.visiteur[data-parti="fuit"] img {
+  animation: course 0.26s ease-in-out infinite alternate;
+  scale: -1 1;
+}
+.scene[data-phase="marche"] .visiteur:not([data-parti="fuit"]) img {
+  animation: pas 0.275s ease-in-out 4 alternate;
+}
+.scene:not([data-phase="marche"]) .visiteur img {
+  animation: souffle calc(2.4s + var(--retard) * 0.3s) ease-in-out infinite alternate;
+}
+@keyframes pas {
+  from {
+    transform: rotate(-2.2deg);
+  }
+  50% {
+    transform: translateY(-2.6%);
+  }
+  to {
+    transform: rotate(2.2deg);
+  }
+}
+@keyframes course {
+  from {
+    transform: rotate(-4deg);
+  }
+  to {
+    transform: translateY(-5%) rotate(3deg);
+  }
+}
+@keyframes souffle {
+  to {
+    transform: scaleY(1.012);
+  }
+}
+.explication {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  justify-content: space-between;
+  min-height: min(600px, var(--haut));
+}
+.verdict {
+  animation: arrive 0.3s ease-out;
+}
+@keyframes arrive {
+  from {
+    opacity: 0;
+  }
+}
+.verdict h1 {
+  margin-bottom: 24px;
+}
+.verdict h2 {
+  margin-top: 20px;
+}
+.verdict p + p {
+  margin-top: 8px;
+}
+.erreur-gardien {
+  font-weight: 800;
+}
+.legende {
+  font-size: 16px;
+  grid-column: 1 / -1;
+  margin-top: 16px;
+  max-width: 62ch;
+}
+
+/* Mon journal */
+.journal {
+  align-items: start;
+  display: grid;
+  gap: clamp(24px, 5vw, 80px);
+  grid-template-columns: minmax(0, 400px) minmax(0, 660px);
+  padding: 24px var(--cote) 64px;
+}
+.journal > div:last-child {
+  display: grid;
+  gap: 20px;
+}
+.intro {
+  font-size: 21px;
+  max-width: 62ch;
+}
+.depot {
+  border: 3px dashed var(--encre);
+  border-radius: 28px;
+  display: grid;
+  gap: 16px;
+  padding: 28px;
+  transition: background-color 0.2s ease;
+}
+.depot[data-dessus] {
+  background: rgb(53 18 46 / 0.12);
+}
+.lecture {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+}
+progress {
+  appearance: none;
+  background: rgb(53 18 46 / 0.16);
+  border: 0;
+  border-radius: 8px;
+  height: 16px;
+  overflow: hidden;
+  width: 100%;
+}
+progress::-webkit-progress-bar {
+  background: transparent;
+}
+progress::-webkit-progress-value {
+  background: var(--encre);
+  transition: width 0.15s linear;
+}
+progress::-moz-progress-bar {
+  background: var(--encre);
+}
+.alerte {
+  font-weight: 800;
+}
+details > summary {
+  cursor: pointer;
+  font-weight: 800;
+  line-height: 44px;
+}
+details[open] {
+  display: grid;
+  gap: 10px;
+}
+details .bouton {
+  justify-self: start;
+  margin-top: 10px;
+}
+textarea,
+input:not([type="file"]) {
+  background: transparent;
+  border: 2px solid var(--encre);
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 12px 16px;
+  width: 100%;
+}
+textarea::placeholder {
+  color: var(--encre);
+  opacity: 0.7;
+}
+
+/* Le rapport et la méthode */
+.page {
+  display: grid;
+  gap: 24px;
+  justify-items: start;
+  margin: 0 auto;
+  max-width: 1240px;
+  padding: 32px var(--cote) 80px;
+  width: 100%;
+}
+.page > section {
+  display: grid;
+  gap: 16px;
+  margin-top: 32px;
+  width: 100%;
+}
+.page > section > p {
+  max-width: 68ch;
+}
+.page > h1 {
+  max-width: 16ch;
+}
+.rapport > h1 {
+  max-width: 20ch;
+}
+.demandes {
+  display: grid;
+  gap: 16px;
+}
+.suspects {
+  display: grid;
+  gap: 40px 48px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr));
+}
+.suspects > li {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 110px minmax(0, 1fr);
+}
+.suspects img {
+  height: 190px;
+  object-fit: contain;
+  object-position: top;
+  width: 110px;
+}
+.suspects ul {
+  font-weight: 700;
+  margin-top: 6px;
+}
+.exemple {
+  display: grid;
+  gap: 6px;
+  padding-bottom: 14px;
+}
+.exemple .passage {
+  font-size: 18px;
+}
+.deux {
+  display: grid;
+  gap: 48px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  margin-top: 32px;
+  width: 100%;
+}
+.deux section {
+  align-content: start;
+  display: grid;
+  gap: 16px;
+}
+.barres {
+  display: grid;
+  gap: 14px;
+  max-width: 640px;
+  width: 100%;
+}
+.barres li {
+  column-gap: 16px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+.barres b {
+  font-weight: 800;
+}
+.barres i {
+  background: var(--encre);
+  border-radius: 0 6px 6px 0;
+  grid-column: 1 / -1;
+  height: 12px;
+  min-width: 3px;
+}
+.barres i[data-pale] {
+  opacity: 0.45;
+}
+.barres small {
+  font-size: 16px;
+  grid-column: 1 / -1;
+}
+.heures {
+  align-items: end;
+  display: grid;
+  gap: 2px;
+  grid-template-columns: repeat(24, 1fr);
+  height: 150px;
+}
+.heures i {
+  background: var(--encre);
+  border-radius: 4px 4px 0 0;
+}
+.axe {
+  border-top: 2px solid var(--encre);
+  display: grid;
+  font-size: 16px;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: -16px;
+  padding-top: 4px;
+}
+pre {
+  border: 2px solid var(--encre);
+  border-radius: 16px;
+  font: 600 17px/1.6 "Nunito Sans Variable", sans-serif;
+  margin: 0;
+  max-height: 260px;
+  max-width: 440px;
+  overflow: auto;
+  padding: 16px 20px;
+  user-select: all;
+}
+section > .bouton,
+section > .discret {
+  justify-self: start;
+}
+.copie:empty {
+  display: none;
+}
+label {
+  font-size: 19px;
+}
+.idees {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+.idees button {
+  font-size: 17px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  padding: 0;
+  text-align: left;
+}
+.idees [aria-pressed="true"] {
+  font-weight: 900;
+}
+.reponse {
+  display: grid;
+  gap: 8px;
+  min-height: 190px;
+  max-width: 800px;
+}
+.reponse h3 {
+  font-size: 34px;
+  font-weight: 800;
+}
+.examens {
+  display: grid;
+  gap: 40px 48px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+.examens > div {
+  align-content: start;
+  display: grid;
+  gap: 14px;
+}
+.gros {
+  font: 800 28px/1.15 var(--titre);
+}
+.sources ul {
+  display: grid;
+  gap: 8px;
+}
+
+@media (max-width: 900px) {
+  .barre {
+    flex-wrap: wrap;
+    padding-block: 12px;
+  }
+  .barre nav {
+    justify-content: space-between;
+    order: 3;
+    gap: 0 4px;
+    width: 100%;
+  }
+  .porte {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+  }
+  .scene {
+    height: clamp(300px, 46svh, 440px);
+    flex: none;
+  }
+  .explication {
+    gap: 20px;
+    min-height: 0;
+  }
+  /* Le bouton juste sous la scène : on voit le visiteur suivant arriver */
+  .explication .boutons {
+    order: -1;
+  }
+  .journal {
+    grid-template-columns: 1fr;
+  }
+  .journal .gardien {
+    width: min(210px, 56vw);
+  }
+}
+@media (max-width: 480px) {
+  :root {
+    font-size: 18px;
+  }
+  .barre nav a {
+    font-size: 15.5px;
+    padding: 0 1px;
+    white-space: nowrap;
+  }
+  .scene .gardien {
+    right: -14px;
+  }
+  .visiteur {
+    height: 47%;
+  }
+  .visiteur[data-place="0"] {
+    --x: -6%;
+  }
+  .visiteur[data-place="1"] {
+    --x: -96%;
+  }
+  .visiteur[data-place="2"],
+  .visiteur[data-place="3"] {
+    --x: -190%;
+  }
+  .suspects > li {
+    gap: 14px;
+    grid-template-columns: 80px minmax(0, 1fr);
+  }
+  .suspects img {
+    height: 140px;
+    width: 80px;
+  }
+  .depot {
+    padding: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
