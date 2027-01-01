@@ -1,19 +1,55 @@
+/* Déclarées comme des couleurs, elles peuvent changer en fondu, même dans un dégradé */
+@property --ciel {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #0d1836;
+}
+@property --horizon {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #2f4d86;
+}
+@property --lueur {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #c9dbff;
+}
 :root {
-  --encre: #35122e;
+  /* Une nuit de pleine lune : l'encre est claire, et la nuit sert à écrire sur ce qui brille */
+  --encre: #f6f0df;
+  --nuit: #14193a;
   --jaune: #ffdc4f;
-  --fond: #bde5df;
+  --ciel: #0d1836;
+  --horizon: #2f4d86;
+  --lueur: #c9dbff;
   --titre: "Gabarito Variable", "Gabarito", system-ui, sans-serif;
   --cote: clamp(20px, 4.5vw, 64px);
   color: var(--encre);
   font: 500 19px/1.5 "Nunito Sans Variable", "Nunito Sans", system-ui, sans-serif;
   -webkit-text-size-adjust: 100%;
 }
+/* Un voleur : la lune devient rousse */
 :root[data-ton="danger"] {
-  --fond: #ff8b6a;
+  --ciel: #1e0f2c;
+  --horizon: #7a2a42;
+  --lueur: #ffb08a;
 }
 html {
-  background: var(--fond);
-  transition: background-color 0.6s ease;
+  background: var(--ciel);
+  color-scheme: dark;
+  transition:
+    --ciel 0.6s ease,
+    --horizon 0.6s ease,
+    --lueur 0.6s ease;
+}
+/* Le ciel ne bouge pas quand la page défile. Un calque fixe, car l'iPhone ignore les fonds fixes */
+html::before {
+  background: linear-gradient(var(--ciel), var(--horizon));
+  content: "";
+  height: 100lvh;
+  inset: 0 0 auto;
+  position: fixed;
+  z-index: -1;
 }
 *,
 *::before,
@@ -23,9 +59,9 @@ html {
 body {
   margin: 0;
   min-height: 100svh;
-  overflow-x: clip;
 }
 #root {
+  overflow-x: clip;
   display: flex;
   flex-direction: column;
   min-height: 100svh;
@@ -89,13 +125,15 @@ mark {
   border-radius: 8px;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
-  color: var(--encre);
+  color: var(--nuit);
   font-weight: 700;
   padding: 2px 8px;
 }
 
 /* La barre du haut */
 .barre {
+  position: relative;
+  z-index: 2;
   align-items: center;
   display: flex;
   gap: 12px 24px;
@@ -149,7 +187,7 @@ mark {
 .bouton {
   background: var(--encre);
   border-radius: 26px;
-  color: #fff;
+  color: var(--nuit);
   display: inline-block;
   font-size: 18px;
   font-weight: 800;
@@ -195,6 +233,29 @@ mark {
   height: max(420px, var(--haut));
   position: relative;
 }
+/* Quelques étoiles, seulement là où il n'y a rien à lire */
+.scene::before {
+  --e: #fff 0 1.2px, transparent 2px;
+  background:
+    radial-gradient(circle at 8% 22%, var(--e)), radial-gradient(circle at 17% 58%, var(--e)), radial-gradient(circle at 24% 12%, var(--e)), radial-gradient(circle at 33% 40%, var(--e)), radial-gradient(circle at 46% 8%, var(--e)),
+    radial-gradient(circle at 52% 66%, var(--e)), radial-gradient(circle at 61% 24%, var(--e)), radial-gradient(circle at 70% 50%, var(--e)), radial-gradient(circle at 78% 14%, var(--e)), radial-gradient(circle at 91% 36%, var(--e));
+  content: "";
+  height: 48%;
+  inset: 0 50% auto calc(-1 * var(--cote));
+  opacity: 0.75;
+  position: absolute;
+}
+/* La lumière de la lune sur le sol */
+.scene::after {
+  background: radial-gradient(closest-side, var(--lueur), transparent);
+  bottom: -7%;
+  content: "";
+  height: 22%;
+  left: -6%;
+  opacity: 0.3;
+  position: absolute;
+  right: -2%;
+}
 .gardien {
   aspect-ratio: 3 / 4;
   position: relative;
@@ -205,6 +266,31 @@ mark {
   position: absolute;
   right: 0;
   z-index: 1;
+}
+/* La lune, juste derrière lui, en haut à droite */
+.gardien .lune,
+.halo {
+  aspect-ratio: 1;
+  height: auto;
+  left: 54%;
+  opacity: 1;
+  position: absolute;
+  top: -7%;
+  width: 56%;
+  z-index: 0;
+}
+.gardien .rousse {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+:root[data-ton="danger"] .rousse {
+  opacity: 1;
+}
+.halo {
+  background: radial-gradient(closest-side, var(--lueur) 45%, transparent);
+  border-radius: 50%;
+  opacity: 0.34;
+  scale: 1.75;
 }
 .gardien img {
   height: 100%;
@@ -259,7 +345,9 @@ mark {
   width: clamp(110px, 24%, 210px);
   z-index: 2;
 }
+/* Un trait de lune autour de chacun : sans lui, les voleurs se fondent dans la nuit */
 .visiteur img {
+  filter: drop-shadow(0 0 1px var(--lueur)) drop-shadow(0 0 1px var(--lueur));
   display: block;
   height: 100%;
   object-fit: contain;
@@ -330,6 +418,8 @@ mark {
   }
 }
 .explication {
+  position: relative;
+  z-index: 2;
   display: flex;
   flex-direction: column;
   gap: 28px;
@@ -388,7 +478,7 @@ mark {
   transition: background-color 0.2s ease;
 }
 .depot[data-dessus] {
-  background: rgb(53 18 46 / 0.12);
+  background: rgb(255 255 255 / 0.1);
 }
 .lecture {
   display: grid;
@@ -397,7 +487,7 @@ mark {
 }
 progress {
   appearance: none;
-  background: rgb(53 18 46 / 0.16);
+  background: rgb(255 255 255 / 0.18);
   border: 0;
   border-radius: 8px;
   height: 16px;
@@ -442,7 +532,7 @@ input:not([type="file"]) {
 }
 textarea::placeholder {
   color: var(--encre);
-  opacity: 0.7;
+  opacity: 0.75;
 }
 
 /* Le rapport et la méthode */
@@ -485,6 +575,7 @@ textarea::placeholder {
   grid-template-columns: 110px minmax(0, 1fr);
 }
 .suspects img {
+  filter: drop-shadow(0 0 1px var(--lueur)) drop-shadow(0 0 1px var(--lueur));
   height: 190px;
   object-fit: contain;
   object-position: top;
@@ -672,6 +763,11 @@ label {
   }
   .scene .gardien {
     right: -14px;
+  }
+  .scene .lune,
+  .scene .halo {
+    left: 47%;
+    top: -3%;
   }
   .visiteur {
     height: 47%;

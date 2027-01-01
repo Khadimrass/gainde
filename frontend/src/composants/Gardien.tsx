@@ -13,6 +13,9 @@ const decrire = (): Record<Pose, string> => ({
 export function Gardien({ pose }: { pose: Pose }) {
   return (
     <div className="gardien" role="img" aria-label={decrire()[pose]}>
+      <span className="halo" aria-hidden="true" />
+      <img className="lune" src="/images/lune.webp" alt="" width={640} height={640} />
+      <img className="lune rousse" src="/images/lune-rousse.webp" alt="" width={640} height={640} />
       {POSES.map((p) => (
         <img key={p} src={`/images/gardien-${p}.webp`} alt="" width={864} height={1152} data-ici={p === pose || undefined} />
       ))}
