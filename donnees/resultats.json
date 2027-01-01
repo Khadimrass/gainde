@@ -1,0 +1,75 @@
+{
+ "seuil": 0.5,
+ "reglage": 6086,
+ "memes_outils": {
+  "attaques": 3714,
+  "formes": 444,
+  "modele": 0.994,
+  "motifs": 0.782
+ },
+ "owasp": {
+  "attaques": 1684,
+  "regles": 150,
+  "modele": 0.855,
+  "motifs": 0.185,
+  "par_famille": {
+   "base": {
+    "attaques": 469,
+    "modele": 0.902,
+    "motifs": 0.224
+   },
+   "fichiers": {
+    "attaques": 47,
+    "modele": 0.872,
+    "motifs": 0.213
+   },
+   "commande": {
+    "attaques": 527,
+    "modele": 0.767,
+    "motifs": 0.137
+   },
+   "code": {
+    "attaques": 512,
+    "modele": 0.9,
+    "motifs": 0.166
+   },
+   "script": {
+    "attaques": 129,
+    "modele": 0.853,
+    "motifs": 0.31
+   }
+  },
+  "pieges": {
+   "textes": 420,
+   "modele": 0.517
+  }
+ },
+ "vrai_site": {
+  "lignes": 3914,
+  "alertes": 0
+ },
+ "origine": {
+  "requetes": 907814,
+  "attaques": 508623,
+  "corrigees": 126003,
+  "jours_d_attaque": [
+   "01/Nov/2020",
+   "17/Jul/2020",
+   "18/Jul/2020",
+   "19/Jul/2020"
+  ],
+  "firefox": {
+   "exactitude": 0.938,
+   "precision": 0.943,
+   "rappel": 0.947
+  },
+  "sql": {
+   "requetes": 250311,
+   "formes": 2118
+  }
+ },
+ "file": {
+  "visites": 144,
+  "justes": 137
+ }
+}
