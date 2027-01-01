@@ -35,12 +35,12 @@ def apres_le_nom(referent: str) -> str:
 
 def cache(url: str) -> bool:
     """Un fichier caché (/.env, /.git/config) n'est jamais une page du site."""
-    return bool(re.search(r"(?:^|/)\.(?!well-known(?:/|$))[\w-]", decoder(url).split("?")[0]))
+    return bool(re.search(r"(?:^|/)\.(?!well-known(?:/|$))[\w-]", decoder(url).split("?")[0], re.A))
 
 
 def ailleurs(url: str) -> bool:
     """L'adresse d'un autre site collée à la place d'une page : il teste si ton site peut servir de relais."""
-    return bool(re.search(r"[a-z]{3,6}:/+[\w-]+\.", decoder(url).split("?")[0], re.I))
+    return bool(re.search(r"[a-z]{3,6}:/+[\w-]+\.", decoder(url).split("?")[0], re.I | re.A))
 
 
 def juger(v: Visite, m: Modele) -> Avis:
